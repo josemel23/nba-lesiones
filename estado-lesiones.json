@@ -11,13 +11,13 @@
         "spg": 1.1,
         "bpg": 0.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "LeBron James",
       "equipo": "Philadelphia 76ers",
       "abrev": "PHI",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3213": {
       "primeraVez": "2026-11-18T03:59:09.615Z",
@@ -51,13 +51,13 @@
         "spg": 0.9,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Stephen Curry",
       "equipo": "Golden State Warriors",
       "abrev": "GS",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3992": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -112,13 +112,13 @@
         "spg": 1.4,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jimmy Butler III",
       "equipo": "Golden State Warriors",
       "abrev": "GS",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "6440": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -131,13 +131,13 @@
         "spg": 0.9,
         "bpg": 0.4
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Tobias Harris",
       "equipo": "San Antonio Spurs",
       "abrev": "SA",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "6442": {
       "primeraVez": "2026-11-27T21:28:08.347Z",
@@ -150,13 +150,13 @@
         "spg": 1.2,
         "bpg": 0.4
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Kyrie Irving",
       "equipo": "Dallas Mavericks",
       "abrev": "DAL",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "6450": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -169,13 +169,13 @@
         "spg": 3.5,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Kawhi Leonard",
       "equipo": "Toronto Raptors",
       "abrev": "TOR",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "6475": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -209,13 +209,13 @@
         "spg": 0.5,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Bradley Beal",
       "equipo": "LA Clippers",
       "abrev": "LAC",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "6583": {
       "primeraVez": "2026-11-28T22:29:22.001Z",
@@ -229,12 +229,14 @@
         "bpg": 1.1
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Anthony Davis",
       "equipo": "Washington Wizards",
       "abrev": "WSH",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 1
     },
     "6585": {
       "primeraVez": "2026-11-26T04:38:16.253Z",
@@ -247,13 +249,13 @@
         "spg": 0.3,
         "bpg": 0.7
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Andre Drummond",
       "equipo": "New York Knicks",
       "abrev": "NY",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "6589": {
       "primeraVez": "2026-11-18T21:40:53.847Z",
@@ -287,13 +289,13 @@
         "spg": 0.7,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Damian Lillard",
       "equipo": "Portland Trail Blazers",
       "abrev": "POR",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "2490149": {
       "primeraVez": "2026-11-17T21:58:41.613Z",
@@ -306,13 +308,13 @@
         "spg": 1.1,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "CJ McCollum",
       "equipo": "Atlanta Hawks",
       "abrev": "ATL",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "2528426": {
       "primeraVez": "2026-11-21T03:41:32.201Z",
@@ -326,12 +328,14 @@
         "bpg": 0.2
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Jordan Clarkson",
       "equipo": "New York Knicks",
       "abrev": "NY",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 9
     },
     "2530530": {
       "primeraVez": "2026-11-18T03:59:09.615Z",
@@ -345,13 +349,14 @@
         "bpg": 0.1
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "T.J. McConnell",
       "equipo": "Indiana Pacers",
       "abrev": "IND",
       "pos": "G",
       "ultimaVez": "2026-11-28T22:29:22.001Z",
-      "diasFuera": 3
+      "diasFuera": 12,
+      "regresoReal": "2026-11-29T22:40:51.343Z"
     },
     "2580365": {
       "primeraVez": "2026-11-24T23:21:17.199Z",
@@ -386,12 +391,14 @@
         "bpg": 0.4
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Kentavious Caldwell-Pope",
       "equipo": "Philadelphia 76ers",
       "abrev": "PHI",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 1
     },
     "2595516": {
       "primeraVez": "2026-11-22T02:46:50.544Z",
@@ -404,13 +411,13 @@
         "spg": 1.4,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Norman Powell",
       "equipo": "Chicago Bulls",
       "abrev": "CHI",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "2990962": {
       "primeraVez": "2026-11-16T23:09:40.959Z",
@@ -423,13 +430,13 @@
         "spg": 0.7,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Taurean Prince",
       "equipo": "Detroit Pistons",
       "abrev": "DET",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "2990992": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -463,13 +470,13 @@
         "spg": 0.5,
         "bpg": 0.9
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jerami Grant",
       "equipo": "Memphis Grizzlies",
       "abrev": "MEM",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "2991230": {
       "primeraVez": "2026-11-14T23:36:10.561Z",
@@ -503,13 +510,13 @@
         "spg": 0.3,
         "bpg": 0.3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Steven Adams",
       "equipo": "Houston Rockets",
       "abrev": "HOU",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "2991350": {
       "primeraVez": "2026-11-19T03:56:10.594Z",
@@ -531,6 +538,25 @@
       "ultimaVez": "2026-11-24T23:21:17.199Z",
       "regresoReal": "2026-11-25T22:54:07.233Z",
       "diasFuera": 7
+    },
+    "3032976": {
+      "primeraVez": "2026-11-29T22:40:51.343Z",
+      "stats": {
+        "gp": 19,
+        "mpg": 29.7,
+        "ppg": 7.9,
+        "rpg": 10.1,
+        "apg": 1.8,
+        "spg": 0.7,
+        "bpg": 0.9
+      },
+      "statsTs": 1795992051343,
+      "activo": true,
+      "nombre": "Rudy Gobert",
+      "equipo": "Minnesota Timberwolves",
+      "abrev": "MIN",
+      "pos": "C",
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3032977": {
       "primeraVez": "2026-11-22T02:46:50.544Z",
@@ -564,13 +590,13 @@
         "spg": 0.8,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Dennis Schroder",
       "equipo": "Charlotte Hornets",
       "abrev": "CHA",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3059318": {
       "primeraVez": "2026-11-24T01:26:32.149Z",
@@ -583,13 +609,13 @@
         "spg": 0.9,
         "bpg": 0.9
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Joel Embiid",
       "equipo": "Philadelphia 76ers",
       "abrev": "PHI",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3059319": {
       "primeraVez": "2026-11-26T22:44:05.953Z",
@@ -613,25 +639,23 @@
       "diasFuera": 1
     },
     "3062679": {
-      "primeraVez": "2026-11-24T23:21:17.199Z",
+      "primeraVez": "2026-11-29T22:40:51.343Z",
       "stats": {
-        "gp": 14,
-        "mpg": 30.8,
-        "ppg": 6.6,
-        "rpg": 6.7,
-        "apg": 4,
+        "gp": 16,
+        "mpg": 31.2,
+        "ppg": 7.1,
+        "rpg": 6.9,
+        "apg": 4.7,
         "spg": 1.5,
-        "bpg": 0.2
+        "bpg": 0.3
       },
-      "statsTs": 1795647247233,
-      "activo": false,
+      "statsTs": 1795992051343,
+      "activo": true,
       "nombre": "Josh Hart",
       "equipo": "New York Knicks",
       "abrev": "NY",
       "pos": "G",
-      "ultimaVez": "2026-11-25T22:54:07.233Z",
-      "regresoReal": "2026-11-26T04:38:16.253Z",
-      "diasFuera": 1
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3064440": {
       "primeraVez": "2026-11-25T22:54:07.233Z",
@@ -644,13 +668,13 @@
         "spg": 1,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Zach LaVine",
       "equipo": "Sacramento Kings",
       "abrev": "SAC",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3078576": {
       "primeraVez": "2026-11-21T03:41:32.201Z",
@@ -726,13 +750,32 @@
         "spg": 0.6,
         "bpg": 1.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Kristaps Porzingis",
       "equipo": "Golden State Warriors",
       "abrev": "GS",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
+    },
+    "3133602": {
+      "primeraVez": "2026-11-29T22:40:51.343Z",
+      "stats": {
+        "gp": 20,
+        "mpg": 20.1,
+        "ppg": 7.2,
+        "rpg": 2.5,
+        "apg": 1.7,
+        "spg": 0.6,
+        "bpg": 0
+      },
+      "statsTs": 1795992051343,
+      "activo": true,
+      "nombre": "Svi Mykhailiuk",
+      "equipo": "Utah Jazz",
+      "abrev": "UTAH",
+      "pos": "G",
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3133603": {
       "primeraVez": "2026-11-27T04:41:58.169Z",
@@ -756,25 +799,23 @@
       "diasFuera": 2
     },
     "3133628": {
-      "primeraVez": "2026-11-19T21:56:26.957Z",
+      "primeraVez": "2026-11-29T22:40:51.343Z",
       "stats": {
-        "gp": 14,
-        "mpg": 26.6,
-        "ppg": 7.1,
-        "rpg": 6,
-        "apg": 2.7,
-        "spg": 0.6,
-        "bpg": 2.1
+        "gp": 19,
+        "mpg": 26.2,
+        "ppg": 7.9,
+        "rpg": 6.4,
+        "apg": 2.5,
+        "spg": 0.5,
+        "bpg": 2.3
       },
-      "statsTs": 1795125386957,
-      "activo": false,
+      "statsTs": 1795992051343,
+      "activo": true,
       "nombre": "Myles Turner",
       "equipo": "Milwaukee Bucks",
       "abrev": "MIL",
       "pos": "C",
-      "ultimaVez": "2026-11-20T03:49:55.187Z",
-      "regresoReal": "2026-11-20T21:38:55.993Z",
-      "diasFuera": 1
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3134907": {
       "primeraVez": "2026-11-28T22:29:22.001Z",
@@ -787,13 +828,13 @@
         "spg": 0.8,
         "bpg": 0.3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Kyle Kuzma",
       "equipo": "Milwaukee Bucks",
       "abrev": "MIL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3134916": {
       "primeraVez": "2026-11-23T03:26:06.221Z",
@@ -869,13 +910,13 @@
         "spg": 1.3,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Caleb Martin",
       "equipo": "Dallas Mavericks",
       "abrev": "DAL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3146557": {
       "primeraVez": "2026-11-15T19:31:25.259Z",
@@ -888,13 +929,13 @@
         "spg": 0.2,
         "bpg": 0.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jock Landale",
       "equipo": "Atlanta Hawks",
       "abrev": "ATL",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3149673": {
       "primeraVez": "2026-11-22T02:46:50.544Z",
@@ -928,13 +969,13 @@
         "spg": 0.7,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Moritz Wagner",
       "equipo": "Brooklyn Nets",
       "abrev": "BKN",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3157465": {
       "primeraVez": "2026-11-15T19:31:25.259Z",
@@ -947,13 +988,13 @@
         "spg": 1.3,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Duncan Robinson",
       "equipo": "Detroit Pistons",
       "abrev": "DET",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3907387": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -966,13 +1007,13 @@
         "spg": 0.7,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Ben Simmons",
       "equipo": "Sacramento Kings",
       "abrev": "SAC",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3907497": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -985,13 +1026,13 @@
         "spg": 1.6,
         "bpg": 0.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Dejounte Murray",
       "equipo": "New Orleans Pelicans",
       "abrev": "NO",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3908809": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -1025,13 +1066,13 @@
         "spg": 1.1,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Dean Wade",
       "equipo": "Philadelphia 76ers",
       "abrev": "PHI",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3913176": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -1065,13 +1106,13 @@
         "spg": 1.3,
         "bpg": 0.4
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jaylen Brown",
       "equipo": "Philadelphia 76ers",
       "abrev": "PHI",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3934672": {
       "primeraVez": "2026-11-25T22:54:07.233Z",
@@ -1105,13 +1146,13 @@
         "spg": 1.3,
         "bpg": 0.4
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Donte DiVincenzo",
       "equipo": "Minnesota Timberwolves",
       "abrev": "MIN",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "3934719": {
       "primeraVez": "2026-11-21T03:41:32.201Z",
@@ -1125,12 +1166,14 @@
         "bpg": 0.9
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "OG Anunoby",
       "equipo": "New York Knicks",
       "abrev": "NY",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 9
     },
     "4065648": {
       "primeraVez": "2026-11-21T03:41:32.201Z",
@@ -1164,13 +1207,13 @@
         "spg": 0.4,
         "bpg": 0.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jonathan Isaac",
       "equipo": "Orlando Magic",
       "abrev": "ORL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4065732": {
       "primeraVez": "2026-11-16T23:09:40.959Z",
@@ -1215,25 +1258,23 @@
       "diasFuera": 7
     },
     "4066211": {
-      "primeraVez": "2026-11-19T03:56:10.594Z",
+      "primeraVez": "2026-11-29T22:40:51.343Z",
       "stats": {
-        "gp": 12,
-        "mpg": 16.3,
+        "gp": 16,
+        "mpg": 16.6,
         "ppg": 6.5,
-        "rpg": 6.6,
-        "apg": 1.3,
-        "spg": 0.8,
-        "bpg": 1
+        "rpg": 6.2,
+        "apg": 1,
+        "spg": 0.7,
+        "bpg": 1.1
       },
-      "statsTs": 1795146595187,
-      "activo": false,
+      "statsTs": 1795992051343,
+      "activo": true,
       "nombre": "Robert Williams III",
       "equipo": "Portland Trail Blazers",
       "abrev": "POR",
       "pos": "C",
-      "ultimaVez": "2026-11-20T21:38:55.993Z",
-      "regresoReal": "2026-11-21T03:41:32.201Z",
-      "diasFuera": 2
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4066218": {
       "primeraVez": "2026-11-20T03:49:55.187Z",
@@ -1330,13 +1371,13 @@
         "spg": 0.6,
         "bpg": 0.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Lauri Markkanen",
       "equipo": "Utah Jazz",
       "abrev": "UTAH",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4066457": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -1413,12 +1454,14 @@
         "bpg": 1.7
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Mo Bamba",
       "equipo": "Utah Jazz",
       "abrev": "UTAH",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 2
     },
     "4277961": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -1431,13 +1474,13 @@
         "spg": 0.3,
         "bpg": 1.3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jaren Jackson Jr.",
       "equipo": "Utah Jazz",
       "abrev": "UTAH",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4278049": {
       "primeraVez": "2026-11-15T19:31:25.259Z",
@@ -1577,12 +1620,14 @@
         "bpg": 0
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Ja Morant",
       "equipo": "Portland Trail Blazers",
       "abrev": "POR",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 15
     },
     "4351852": {
       "primeraVez": "2026-11-22T02:46:50.544Z",
@@ -1595,13 +1640,13 @@
         "spg": 0.7,
         "bpg": 0.8
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Mitchell Robinson",
       "equipo": "Boston Celtics",
       "abrev": "BOS",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4395625": {
       "primeraVez": "2026-11-18T21:40:53.847Z",
@@ -1614,34 +1659,32 @@
         "spg": 0.4,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "RJ Barrett",
       "equipo": "Toronto Raptors",
       "abrev": "TOR",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4395628": {
-      "primeraVez": "2026-11-22T02:46:50.544Z",
+      "primeraVez": "2026-11-29T22:40:51.343Z",
       "stats": {
-        "gp": 16,
-        "mpg": 32.4,
-        "ppg": 21.7,
+        "gp": 18,
+        "mpg": 32.7,
+        "ppg": 22.1,
         "rpg": 5.4,
         "apg": 2.8,
-        "spg": 1.8,
+        "spg": 1.7,
         "bpg": 0.6
       },
-      "statsTs": 1795404366221,
-      "activo": false,
+      "statsTs": 1795992051343,
+      "activo": true,
       "nombre": "Zion Williamson",
       "equipo": "New Orleans Pelicans",
       "abrev": "NO",
       "pos": "F",
-      "ultimaVez": "2026-11-23T03:26:06.221Z",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 2
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4395702": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -1696,13 +1739,13 @@
         "spg": 1,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Tyler Herro",
       "equipo": "Milwaukee Bucks",
       "abrev": "MIL",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4396818": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -1715,13 +1758,13 @@
         "spg": 0.8,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jordan Miller",
       "equipo": "LA Clippers",
       "abrev": "LAC",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4396909": {
       "primeraVez": "2026-11-24T01:26:32.149Z",
@@ -1755,13 +1798,13 @@
         "spg": 1.3,
         "bpg": 0.8
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Tyrese Haliburton",
       "equipo": "Indiana Pacers",
       "abrev": "IND",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4397014": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -1837,13 +1880,13 @@
         "spg": 2.2,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Kevin Porter Jr.",
       "equipo": "Orlando Magic",
       "abrev": "ORL",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4397189": {
       "primeraVez": "2026-11-20T21:38:55.993Z",
@@ -1857,13 +1900,14 @@
         "bpg": 1
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Jalen Smith",
       "equipo": "Chicago Bulls",
       "abrev": "CHI",
       "pos": "F",
       "ultimaVez": "2026-11-28T22:29:22.001Z",
-      "diasFuera": 2
+      "diasFuera": 9,
+      "regresoReal": "2026-11-29T22:40:51.343Z"
     },
     "4397204": {
       "primeraVez": "2026-11-26T22:44:05.953Z",
@@ -2128,13 +2172,13 @@
         "spg": 1,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Scotty Pippen Jr.",
       "equipo": "Memphis Grizzlies",
       "abrev": "MEM",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4431823": {
       "primeraVez": "2026-11-23T03:26:06.221Z",
@@ -2148,12 +2192,14 @@
         "bpg": 0.3
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Miles McBride",
       "equipo": "New York Knicks",
       "abrev": "NY",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 7
     },
     "4432158": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2166,13 +2212,13 @@
         "spg": 0.6,
         "bpg": 1.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Evan Mobley",
       "equipo": "Cleveland Cavaliers",
       "abrev": "CLE",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432166": {
       "primeraVez": "2026-11-18T21:40:53.847Z",
@@ -2185,13 +2231,13 @@
         "spg": 1.3,
         "bpg": 0.9
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Cade Cunningham",
       "equipo": "Detroit Pistons",
       "abrev": "DET",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "ultimaVez": "2026-11-29T22:40:51.343Z",
       "diasFuera": 4
     },
     "4432171": {
@@ -2205,13 +2251,13 @@
         "spg": 1,
         "bpg": 0.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Moses Moody",
       "equipo": "Golden State Warriors",
       "abrev": "GS",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432181": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2245,13 +2291,13 @@
         "spg": 0,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Reece Beekman",
       "equipo": "Washington Wizards",
       "abrev": "WSH",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432247": {
       "primeraVez": "2026-11-15T19:31:25.259Z",
@@ -2264,13 +2310,13 @@
         "spg": 0.9,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jaylen Clark",
       "equipo": "Minnesota Timberwolves",
       "abrev": "MIN",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432573": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2283,13 +2329,13 @@
         "spg": 1,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Paolo Banchero",
       "equipo": "Orlando Magic",
       "abrev": "ORL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432582": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2337,12 +2383,14 @@
         "bpg": 1
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Isaiah Stewart",
       "equipo": "Memphis Grizzlies",
       "abrev": "MEM",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 3
     },
     "4432816": {
       "primeraVez": "2026-11-26T04:38:16.253Z",
@@ -2355,13 +2403,13 @@
         "spg": 1.6,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "LaMelo Ball",
       "equipo": "Minnesota Timberwolves",
       "abrev": "MIN",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432819": {
       "primeraVez": "2026-11-24T23:21:17.199Z",
@@ -2395,13 +2443,13 @@
         "spg": 0.3,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jaylin Williams",
       "equipo": "Oklahoma City Thunder",
       "abrev": "OKC",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432848": {
       "primeraVez": "2026-11-28T22:29:22.001Z",
@@ -2414,13 +2462,13 @@
         "spg": 0.7,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jaime Jaquez Jr.",
       "equipo": "Milwaukee Bucks",
       "abrev": "MIL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4432907": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2433,13 +2481,13 @@
         "spg": 0.5,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Justin Champagnie",
       "equipo": "Washington Wizards",
       "abrev": "WSH",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4433076": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2452,13 +2500,13 @@
         "spg": 0,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Ben Sheppard",
       "equipo": "Indiana Pacers",
       "abrev": "IND",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4433134": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2555,13 +2603,13 @@
         "spg": 0.7,
         "bpg": 3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Chet Holmgren",
       "equipo": "Oklahoma City Thunder",
       "abrev": "OKC",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4433268": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2616,13 +2664,13 @@
         "spg": 1,
         "bpg": 1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jalen Duren",
       "equipo": "Detroit Pistons",
       "abrev": "DET",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4576060": {
       "primeraVez": "2026-11-24T23:21:17.199Z",
@@ -2698,13 +2746,13 @@
         "spg": 0.4,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Vit Krejci",
       "equipo": "Portland Trail Blazers",
       "abrev": "POR",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4585618": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2759,13 +2807,13 @@
         "spg": 1.5,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Quenton Jackson",
       "equipo": "Indiana Pacers",
       "abrev": "IND",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4592979": {
       "primeraVez": "2026-11-17T21:58:41.613Z",
@@ -2841,13 +2889,13 @@
         "spg": 1.3,
         "bpg": 0.7
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jalen Williams",
       "equipo": "Oklahoma City Thunder",
       "abrev": "OKC",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4594268": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -2860,13 +2908,13 @@
         "spg": 2,
         "bpg": 0.8
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Anthony Edwards",
       "equipo": "Minnesota Timberwolves",
       "abrev": "MIN",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4594327": {
       "primeraVez": "2026-11-14T23:36:10.561Z",
@@ -2892,22 +2940,21 @@
     "4600663": {
       "primeraVez": "2026-11-26T04:38:16.253Z",
       "stats": {
-        "gp": 15,
-        "mpg": 20.2,
-        "ppg": 8.9,
-        "rpg": 7.1,
+        "gp": 16,
+        "mpg": 19.8,
+        "ppg": 8.6,
+        "rpg": 7,
         "apg": 0.9,
         "spg": 0.3,
         "bpg": 1.1
       },
-      "statsTs": 1795754518169,
-      "activo": false,
+      "statsTs": 1795992051343,
+      "activo": true,
       "nombre": "Zach Edey",
       "equipo": "Memphis Grizzlies",
       "abrev": "MEM",
       "pos": "C",
-      "ultimaVez": "2026-11-27T21:28:08.347Z",
-      "regresoReal": "2026-11-28T22:29:22.001Z",
+      "ultimaVez": "2026-11-29T22:40:51.343Z",
       "diasFuera": 3
     },
     "4601025": {
@@ -2963,13 +3010,13 @@
         "spg": 1.1,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jamir Watkins",
       "equipo": "Washington Wizards",
       "abrev": "WSH",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4683021": {
       "primeraVez": "2026-11-17T21:58:41.613Z",
@@ -3003,13 +3050,13 @@
         "spg": 0.3,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Bennedict Mathurin",
       "equipo": "New Orleans Pelicans",
       "abrev": "NO",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4683688": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3022,13 +3069,13 @@
         "spg": 0.6,
         "bpg": 1.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Dereck Lively II",
       "equipo": "Dallas Mavericks",
       "abrev": "DAL",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4683692": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3041,13 +3088,13 @@
         "spg": 2.3,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Cason Wallace",
       "equipo": "Oklahoma City Thunder",
       "abrev": "OKC",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4683742": {
       "primeraVez": "2026-11-25T22:54:07.233Z",
@@ -3060,13 +3107,13 @@
         "spg": 0.2,
         "bpg": 0.3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Julian Reese",
       "equipo": "New Orleans Pelicans",
       "abrev": "NO",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4683747": {
       "primeraVez": "2026-11-15T23:41:01.688Z",
@@ -3122,12 +3169,14 @@
         "bpg": 0.3
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Ja'Kobe Walter",
       "equipo": "Toronto Raptors",
       "abrev": "TOR",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 1
     },
     "4684740": {
       "primeraVez": "2026-11-16T23:09:40.959Z",
@@ -3161,13 +3210,13 @@
         "spg": 0.9,
         "bpg": 0.9
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Mark Williams",
       "equipo": "Phoenix Suns",
       "abrev": "PHX",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4702656": {
       "primeraVez": "2026-11-26T22:44:05.953Z",
@@ -3222,13 +3271,13 @@
         "spg": 0.5,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Chris Youngblood",
       "equipo": "Portland Trail Blazers",
       "abrev": "POR",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4712849": {
       "primeraVez": "2026-11-27T21:28:08.347Z",
@@ -3242,12 +3291,14 @@
         "bpg": 0.9
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Anthony Black",
       "equipo": "Orlando Magic",
       "abrev": "ORL",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 2
     },
     "4712863": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3260,13 +3311,13 @@
         "spg": 0.8,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Mouhamed Gueye",
       "equipo": "Atlanta Hawks",
       "abrev": "ATL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4781746": {
       "primeraVez": "2026-11-21T03:41:32.201Z",
@@ -3321,13 +3372,13 @@
         "spg": 0.8,
         "bpg": 1.3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Dominick Barlow",
       "equipo": "Philadelphia 76ers",
       "abrev": "PHI",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4871141": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3340,13 +3391,13 @@
         "spg": 0.2,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Ariel Hukporti",
       "equipo": "Philadelphia 76ers",
       "abrev": "PHI",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4871144": {
       "primeraVez": "2026-11-19T03:56:10.594Z",
@@ -3380,13 +3431,13 @@
         "spg": 0.4,
         "bpg": 0.6
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Josh Giddey",
       "equipo": "Chicago Bulls",
       "abrev": "CHI",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4873153": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3420,13 +3471,13 @@
         "spg": 0.2,
         "bpg": 0.2
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Asa Newell",
       "equipo": "Atlanta Hawks",
       "abrev": "ATL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4888725": {
       "primeraVez": "2026-11-21T20:20:05.520Z",
@@ -3481,13 +3532,13 @@
         "spg": 0.5,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Maxime Raynaud",
       "equipo": "Sacramento Kings",
       "abrev": "SAC",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4900671": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3521,13 +3572,13 @@
         "spg": 1.4,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Shaedon Sharpe",
       "equipo": "Portland Trail Blazers",
       "abrev": "POR",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4997526": {
       "primeraVez": "2026-11-14T23:36:10.561Z",
@@ -3582,13 +3633,13 @@
         "spg": 0.6,
         "bpg": 0.3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Gui Santos",
       "equipo": "Golden State Warriors",
       "abrev": "GS",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "4997537": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3601,13 +3652,13 @@
         "spg": 0.5,
         "bpg": 0.7
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Tristan Vukcevic",
       "equipo": "Washington Wizards",
       "abrev": "WSH",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5037871": {
       "primeraVez": "2026-11-18T03:59:09.615Z",
@@ -3654,13 +3705,13 @@
         "spg": 0.8,
         "bpg": 0.8
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Cameron Boozer",
       "equipo": "Memphis Grizzlies",
       "abrev": "MEM",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5060631": {
       "primeraVez": "2026-11-15T19:31:25.259Z",
@@ -3694,13 +3745,13 @@
         "spg": 0,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Kon Knueppel",
       "equipo": "Charlotte Hornets",
       "abrev": "CHA",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5061589": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3726,13 +3777,13 @@
     "5061603": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
       "stats": null,
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Thomas Sorber",
       "equipo": "Oklahoma City Thunder",
       "abrev": "OKC",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5093267": {
       "primeraVez": "2026-11-19T03:56:10.594Z",
@@ -3766,13 +3817,13 @@
         "spg": 1.8,
         "bpg": 0.9
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Caleb Wilson",
       "equipo": "Chicago Bulls",
       "abrev": "CHI",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5101761": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3798,13 +3849,13 @@
     "5101845": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
       "stats": null,
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Jayden Quaintance",
       "equipo": "San Antonio Spurs",
       "abrev": "SA",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5104157": {
       "primeraVez": "2026-11-24T01:26:32.149Z",
@@ -3830,13 +3881,13 @@
     "5105462": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
       "stats": null,
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Richie Saunders",
       "equipo": "Memphis Grizzlies",
       "abrev": "MEM",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5105550": {
       "primeraVez": "2026-11-15T19:31:25.259Z",
@@ -3849,13 +3900,13 @@
         "spg": 0.3,
         "bpg": 0.4
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "GG Jackson",
       "equipo": "Memphis Grizzlies",
       "abrev": "MEM",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5105553": {
       "primeraVez": "2026-11-16T23:09:40.959Z",
@@ -3902,13 +3953,13 @@
     "5105571": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
       "stats": null,
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Henri Veesaar",
       "equipo": "Atlanta Hawks",
       "abrev": "ATL",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5105637": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -3932,7 +3983,7 @@
       "diasFuera": 9
     },
     "5105841": {
-      "primeraVez": "2026-11-17T21:58:41.613Z",
+      "primeraVez": "2026-11-29T22:40:51.343Z",
       "stats": {
         "gp": 3,
         "mpg": 1.7,
@@ -3942,15 +3993,13 @@
         "spg": 0,
         "bpg": 0
       },
-      "statsTs": 1795210735993,
-      "activo": false,
+      "statsTs": 1795992051343,
+      "activo": true,
       "nombre": "Felix Okpara",
       "equipo": "Washington Wizards",
       "abrev": "WSH",
       "pos": "F",
-      "ultimaVez": "2026-11-21T03:41:32.201Z",
-      "regresoReal": "2026-11-21T20:20:05.520Z",
-      "diasFuera": 4
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5105854": {
       "primeraVez": "2026-11-19T03:56:10.594Z",
@@ -3984,13 +4033,13 @@
         "spg": 0.1,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Tobi Lawal",
       "equipo": "Dallas Mavericks",
       "abrev": "DAL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5106268": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -4003,24 +4052,24 @@
         "spg": 0.6,
         "bpg": 0.5
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Nae'Qwan Tomlin",
       "equipo": "Cleveland Cavaliers",
       "abrev": "CLE",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5107251": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
       "stats": null,
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Izaiyah Nelson",
       "equipo": "Orlando Magic",
       "abrev": "ORL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5108024": {
       "primeraVez": "2026-11-28T22:29:22.001Z",
@@ -4033,24 +4082,24 @@
         "spg": 0.4,
         "bpg": 0.8
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Yanic Konan Niederhauser",
       "equipo": "LA Clippers",
       "abrev": "LAC",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5148538": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
       "stats": null,
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Tarik Biberovic",
       "equipo": "Dallas Mavericks",
       "abrev": "DAL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5149077": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -4074,7 +4123,7 @@
       "diasFuera": 8
     },
     "5157066": {
-      "primeraVez": "2026-11-14T21:03:32.236Z",
+      "primeraVez": "2026-11-29T22:40:51.343Z",
       "stats": {
         "gp": 35,
         "mpg": 18.4,
@@ -4084,15 +4133,32 @@
         "spg": 0.6,
         "bpg": 0.2
       },
-      "statsTs": 1795483592149,
-      "activo": false,
+      "statsTs": 1795992051343,
+      "activo": true,
       "nombre": "Johnny Furphy",
       "equipo": "Indiana Pacers",
       "abrev": "IND",
       "pos": "G",
-      "ultimaVez": "2026-11-24T01:26:32.149Z",
-      "regresoReal": "2026-11-24T23:21:17.199Z",
-      "diasFuera": 10
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
+    },
+    "5157587": {
+      "primeraVez": "2026-11-29T22:40:51.343Z",
+      "stats": {
+        "gp": 1,
+        "mpg": 2,
+        "ppg": 0,
+        "rpg": 1,
+        "apg": 0,
+        "spg": 0,
+        "bpg": 0
+      },
+      "statsTs": 1795992051343,
+      "activo": true,
+      "nombre": "Rocco Zikarsky",
+      "equipo": "Minnesota Timberwolves",
+      "abrev": "MIN",
+      "pos": "C",
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5159925": {
       "primeraVez": "2026-11-20T21:38:55.993Z",
@@ -4105,13 +4171,13 @@
         "spg": 0.7,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Nikola Topic",
       "equipo": "Oklahoma City Thunder",
       "abrev": "OKC",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5160992": {
       "primeraVez": "2026-11-14T23:36:10.561Z",
@@ -4145,13 +4211,13 @@
         "spg": 0.1,
         "bpg": 1.7
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Aday Mara",
       "equipo": "Oklahoma City Thunder",
       "abrev": "OKC",
       "pos": "C",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5175737": {
       "primeraVez": "2026-11-25T22:54:07.233Z",
@@ -4178,12 +4244,14 @@
       "primeraVez": "2026-11-28T22:29:22.001Z",
       "stats": null,
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Michael Ajayi",
       "equipo": "Charlotte Hornets",
       "abrev": "CHA",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 1
     },
     "5214637": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -4196,13 +4264,13 @@
         "spg": 0.5,
         "bpg": 0.3
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Noah Penda",
       "equipo": "Orlando Magic",
       "abrev": "ORL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5214640": {
       "primeraVez": "2026-11-27T21:28:08.347Z",
@@ -4215,13 +4283,32 @@
         "spg": 0.7,
         "bpg": 0.1
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Kasparas Jakucionis",
       "equipo": "Milwaukee Bucks",
       "abrev": "MIL",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
+    },
+    "5217746": {
+      "primeraVez": "2026-11-29T22:40:51.343Z",
+      "stats": {
+        "gp": 11,
+        "mpg": 8.4,
+        "ppg": 2.9,
+        "rpg": 2.3,
+        "apg": 0.8,
+        "spg": 0.3,
+        "bpg": 0.1
+      },
+      "statsTs": 1795992051343,
+      "activo": true,
+      "nombre": "Yang Hansen",
+      "equipo": "Portland Trail Blazers",
+      "abrev": "POR",
+      "pos": "C",
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5238230": {
       "primeraVez": "2026-11-14T23:36:10.561Z",
@@ -4256,12 +4343,14 @@
         "bpg": 0.2
       },
       "statsTs": 1795904962001,
-      "activo": true,
+      "activo": false,
       "nombre": "Noa Essengue",
       "equipo": "Chicago Bulls",
       "abrev": "CHI",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-28T22:29:22.001Z",
+      "regresoReal": "2026-11-29T22:40:51.343Z",
+      "diasFuera": 2
     },
     "5258459": {
       "primeraVez": "2026-11-19T21:56:26.957Z",
@@ -4274,13 +4363,13 @@
         "spg": 0.2,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Ebuka Okorie",
       "equipo": "Detroit Pistons",
       "abrev": "DET",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5279129": {
       "primeraVez": "2026-11-14T21:03:32.236Z",
@@ -4293,13 +4382,13 @@
         "spg": 0,
         "bpg": 0
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Sergio de Larrea",
       "equipo": "Dallas Mavericks",
       "abrev": "DAL",
       "pos": "F",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     },
     "5279130": {
       "primeraVez": "2026-11-21T03:41:32.201Z",
@@ -4312,14 +4401,14 @@
         "spg": 1.1,
         "bpg": 0.4
       },
-      "statsTs": 1795904962001,
+      "statsTs": 1795992051343,
       "activo": true,
       "nombre": "Nolan Traore",
       "equipo": "Brooklyn Nets",
       "abrev": "BKN",
       "pos": "G",
-      "ultimaVez": "2026-11-28T22:29:22.001Z"
+      "ultimaVez": "2026-11-29T22:40:51.343Z"
     }
   },
-  "actualizado": "2026-11-28T22:29:22.001Z"
+  "actualizado": "2026-11-29T22:40:51.343Z"
 }
