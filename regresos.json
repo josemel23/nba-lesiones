@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T10:15:54.675Z",
+  "actualizado": "2026-12-04T23:14:48.266Z",
   "regresos": [
     {
       "espnId": "1966",
@@ -160,6 +160,24 @@
         "rpg": 2.7,
         "apg": 1.7,
         "spg": 0.8,
+        "bpg": 0.4
+      }
+    },
+    {
+      "espnId": "2991230",
+      "nombre": "Fred VanVleet",
+      "equipo": "Houston Rockets",
+      "abrev": "HOU",
+      "pos": "G",
+      "regresoReal": "2026-12-04T23:14:48.266Z",
+      "diasFuera": 2,
+      "stats": {
+        "gp": 18,
+        "mpg": 29.9,
+        "ppg": 13.5,
+        "rpg": 2.7,
+        "apg": 5.7,
+        "spg": 1.1,
         "bpg": 0.4
       }
     },
@@ -1305,6 +1323,24 @@
         "apg": 1.6,
         "spg": 0.7,
         "bpg": 0.5
+      }
+    },
+    {
+      "espnId": "4592857",
+      "nombre": "Isaiah Crawford",
+      "equipo": "Houston Rockets",
+      "abrev": "HOU",
+      "pos": "F",
+      "regresoReal": "2026-12-04T23:14:48.266Z",
+      "diasFuera": 4,
+      "stats": {
+        "gp": 13,
+        "mpg": 5.4,
+        "ppg": 2.4,
+        "rpg": 1.2,
+        "apg": 0.2,
+        "spg": 0.2,
+        "bpg": 0.1
       }
     },
     {
