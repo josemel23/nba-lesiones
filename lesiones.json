@@ -1,8 +1,8 @@
 {
-  "actualizado": "2026-12-06T22:46:56.130Z",
+  "actualizado": "2026-12-08T05:00:07.157Z",
   "fuente": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries",
-  "espnTimestamp": "2026-12-06T22:46:49Z",
-  "total": 91,
+  "espnTimestamp": "2026-12-08T04:59:59Z",
+  "total": 93,
   "jugadores": [
     {
       "equipo": "Atlanta Hawks",
@@ -10,14 +10,14 @@
       "nombre": "Luguentz Dort",
       "espnId": "4397020",
       "pos": "G",
-      "estado": "Day-To-Day",
-      "fantasy": "GTD",
+      "estado": "Out",
+      "fantasy": "OUT",
       "fueraTemporada": false,
       "lesion": "Shoulder",
-      "regreso": "2026-12-08",
-      "fecha": "2026-12-05T07:00Z",
-      "comentario": "Dort (shoulder) won't return to Friday's game against the 76ers.",
-      "nivel": "dia_a_dia",
+      "regreso": "2026-12-17",
+      "fecha": "2026-12-07T16:08Z",
+      "comentario": "Dort has been diagnosed with an AC joint sprain in his left shoulder and will be re-evaluated in approximately seven to 10 days.",
+      "nivel": "out",
       "stats": {
         "gp": 22,
         "mpg": 24.5,
@@ -27,7 +27,7 @@
         "spg": 1.2,
         "bpg": 0.2
       },
-      "diasFuera": 1
+      "diasFuera": 2
     },
     {
       "equipo": "Atlanta Hawks",
@@ -52,7 +52,7 @@
         "spg": 0.2,
         "bpg": 0.2
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Atlanta Hawks",
@@ -77,7 +77,7 @@
         "spg": 1.1,
         "bpg": 0.5
       },
-      "diasFuera": 19
+      "diasFuera": 20
     },
     {
       "equipo": "Atlanta Hawks",
@@ -102,7 +102,7 @@
         "spg": 0.8,
         "bpg": 0.5
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Atlanta Hawks",
@@ -119,32 +119,7 @@
       "comentario": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday.",
       "nivel": "out",
       "stats": null,
-      "diasFuera": 22
-    },
-    {
-      "equipo": "Brooklyn Nets",
-      "abrev": "BKN",
-      "nombre": "Egor Demin",
-      "espnId": "5175643",
-      "pos": "G",
-      "estado": "Day-To-Day",
-      "fantasy": "GTD",
-      "fueraTemporada": false,
-      "lesion": "Back",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T20:41Z",
-      "comentario": "Demin (back) is listed as probable for Monday's game against the Bulls.",
-      "nivel": "probable",
-      "stats": {
-        "gp": 15,
-        "mpg": 22.9,
-        "ppg": 10.7,
-        "rpg": 2.2,
-        "apg": 3,
-        "spg": 0.9,
-        "bpg": 0.3
-      },
-      "diasFuera": 0
+      "diasFuera": 23
     },
     {
       "equipo": "Brooklyn Nets",
@@ -169,7 +144,7 @@
         "spg": 0.7,
         "bpg": 0.1
       },
-      "diasFuera": 10
+      "diasFuera": 12
     },
     {
       "equipo": "Brooklyn Nets",
@@ -194,32 +169,7 @@
         "spg": 1.1,
         "bpg": 0.4
       },
-      "diasFuera": 15
-    },
-    {
-      "equipo": "Charlotte Hornets",
-      "abrev": "CHA",
-      "nombre": "Coby White",
-      "espnId": "4395651",
-      "pos": "G",
-      "estado": "Day-To-Day",
-      "fantasy": "GTD",
-      "fueraTemporada": false,
-      "lesion": "Back",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T22:22Z",
-      "comentario": "White (back) is listed as questionable for Monday's game in Toronto.",
-      "nivel": "duda",
-      "stats": {
-        "gp": 13,
-        "mpg": 23.6,
-        "ppg": 17.4,
-        "rpg": 2.6,
-        "apg": 3.8,
-        "spg": 0.7,
-        "bpg": 0.4
-      },
-      "diasFuera": 0
+      "diasFuera": 17
     },
     {
       "equipo": "Charlotte Hornets",
@@ -244,7 +194,32 @@
         "spg": 0,
         "bpg": 0
       },
-      "diasFuera": 22
+      "diasFuera": 23
+    },
+    {
+      "equipo": "Chicago Bulls",
+      "abrev": "CHI",
+      "nombre": "Josh Giddey",
+      "espnId": "4871145",
+      "pos": "G",
+      "estado": "Out",
+      "fantasy": "OUT",
+      "fueraTemporada": false,
+      "lesion": "Hamstring",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T23:30Z",
+      "comentario": "Giddey (hamstring) won't play in Monday's game against the Nets, Will Gottlieb reports.",
+      "nivel": "out",
+      "stats": {
+        "gp": 20,
+        "mpg": 28.6,
+        "ppg": 10.3,
+        "rpg": 6.3,
+        "apg": 9.2,
+        "spg": 0.4,
+        "bpg": 0.7
+      },
+      "diasFuera": 0
     },
     {
       "equipo": "Chicago Bulls",
@@ -253,12 +228,12 @@
       "espnId": "2595516",
       "pos": "G",
       "estado": "Out",
-      "fantasy": "GTD",
+      "fantasy": "OUT",
       "fueraTemporada": false,
       "lesion": "Hamstring",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T19:08Z",
-      "comentario": "Powell (hamstring) is listed as doubtful for Monday's game against the Nets.",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T17:36Z",
+      "comentario": "Powell (hamstring) has been ruled out for Monday's game against Brooklyn.",
       "nivel": "out",
       "stats": {
         "gp": 13,
@@ -269,7 +244,7 @@
         "spg": 1.4,
         "bpg": 0.2
       },
-      "diasFuera": 14
+      "diasFuera": 16
     },
     {
       "equipo": "Chicago Bulls",
@@ -294,7 +269,7 @@
         "spg": 1.8,
         "bpg": 0.9
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Cleveland Cavaliers",
@@ -302,12 +277,12 @@
       "nombre": "Meleek Thomas",
       "espnId": "5041951",
       "pos": "G",
-      "estado": "Out",
-      "fantasy": "OUT",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Illness",
       "regreso": "2026-12-10",
-      "fecha": "2026-12-06T22:12Z",
+      "fecha": "2026-12-07T03:09Z",
       "comentario": "Thomas (illness) has been ruled out for Sunday's game against the Magic, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.",
       "nivel": "out",
       "stats": {
@@ -319,7 +294,7 @@
         "spg": 1.3,
         "bpg": 0.2
       },
-      "diasFuera": 0
+      "diasFuera": 1
     },
     {
       "equipo": "Cleveland Cavaliers",
@@ -344,7 +319,7 @@
         "spg": 0.6,
         "bpg": 0.3
       },
-      "diasFuera": 4
+      "diasFuera": 5
     },
     {
       "equipo": "Cleveland Cavaliers",
@@ -369,7 +344,7 @@
         "spg": 0.6,
         "bpg": 0.5
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Cleveland Cavaliers",
@@ -378,7 +353,7 @@
       "espnId": "4432158",
       "pos": "C",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Toe",
       "regreso": "2026-12-10",
@@ -394,7 +369,32 @@
         "spg": 0.6,
         "bpg": 1.1
       },
-      "diasFuera": 22
+      "diasFuera": 23
+    },
+    {
+      "equipo": "Dallas Mavericks",
+      "abrev": "DAL",
+      "nombre": "Dereck Lively II",
+      "espnId": "4683688",
+      "pos": "C",
+      "estado": "Out",
+      "fantasy": "OUT",
+      "fueraTemporada": false,
+      "lesion": "Foot",
+      "regreso": "2026-12-22",
+      "fecha": "2026-12-07T15:11Z",
+      "comentario": "Lively (foot) has progressed to non-contact work in team practices and will be re-evaluated in approximately two weeks.",
+      "nivel": "out",
+      "stats": {
+        "gp": 7,
+        "mpg": 16.4,
+        "ppg": 4.3,
+        "rpg": 5.3,
+        "apg": 1.9,
+        "spg": 0.6,
+        "bpg": 1.6
+      },
+      "diasFuera": 23
     },
     {
       "equipo": "Dallas Mavericks",
@@ -419,7 +419,7 @@
         "spg": 0.1,
         "bpg": 0.1
       },
-      "diasFuera": 4
+      "diasFuera": 5
     },
     {
       "equipo": "Dallas Mavericks",
@@ -444,7 +444,7 @@
         "spg": 1.3,
         "bpg": 0.1
       },
-      "diasFuera": 8
+      "diasFuera": 9
     },
     {
       "equipo": "Dallas Mavericks",
@@ -461,32 +461,7 @@
       "comentario": "Biberovic (heel) will remain on the inactive list for Wednesday's game against the Magic.",
       "nivel": "out",
       "stats": null,
-      "diasFuera": 22
-    },
-    {
-      "equipo": "Dallas Mavericks",
-      "abrev": "DAL",
-      "nombre": "Dereck Lively II",
-      "espnId": "4683688",
-      "pos": "C",
-      "estado": "Out",
-      "fantasy": "OUT",
-      "fueraTemporada": false,
-      "lesion": "Foot",
-      "regreso": "2026-12-14",
-      "fecha": "2026-11-29T22:57Z",
-      "comentario": "Lively (foot) has been ruled out for Monday's game against Boston.",
-      "nivel": "out",
-      "stats": {
-        "gp": 7,
-        "mpg": 16.4,
-        "ppg": 4.3,
-        "rpg": 5.3,
-        "apg": 1.9,
-        "spg": 0.6,
-        "bpg": 1.6
-      },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Dallas Mavericks",
@@ -511,7 +486,32 @@
         "spg": 0,
         "bpg": 0
       },
-      "diasFuera": 22
+      "diasFuera": 23
+    },
+    {
+      "equipo": "Denver Nuggets",
+      "abrev": "DEN",
+      "nombre": "Jamal Murray",
+      "espnId": "3936299",
+      "pos": "G",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
+      "fueraTemporada": false,
+      "lesion": "Ankle",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T19:30Z",
+      "comentario": "Murray recorded 15 points (7-14 FG, 1-7 3Pt), three rebounds, six assists, one block and one steal across 31 minutes during Sunday's 115-102 victory over the Kings.",
+      "nivel": "dia_a_dia",
+      "stats": {
+        "gp": 20,
+        "mpg": 36.4,
+        "ppg": 26.1,
+        "rpg": 4.6,
+        "apg": 5.3,
+        "spg": 1.3,
+        "bpg": 1
+      },
+      "diasFuera": 0
     },
     {
       "equipo": "Denver Nuggets",
@@ -536,7 +536,7 @@
         "spg": 0.2,
         "bpg": 0.5
       },
-      "diasFuera": 5
+      "diasFuera": 6
     },
     {
       "equipo": "Detroit Pistons",
@@ -561,7 +561,7 @@
         "spg": 1,
         "bpg": 0.2
       },
-      "diasFuera": 0
+      "diasFuera": 1
     },
     {
       "equipo": "Detroit Pistons",
@@ -586,7 +586,7 @@
         "spg": 1.3,
         "bpg": 0.9
       },
-      "diasFuera": 0
+      "diasFuera": 1
     },
     {
       "equipo": "Detroit Pistons",
@@ -611,7 +611,7 @@
         "spg": 1.3,
         "bpg": 0.9
       },
-      "diasFuera": 18
+      "diasFuera": 19
     },
     {
       "equipo": "Detroit Pistons",
@@ -636,7 +636,7 @@
         "spg": 1,
         "bpg": 1
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Detroit Pistons",
@@ -661,32 +661,32 @@
         "spg": 0.7,
         "bpg": 0
       },
-      "diasFuera": 19
+      "diasFuera": 21
     },
     {
       "equipo": "Golden State Warriors",
       "abrev": "GS",
-      "nombre": "Stephen Curry",
-      "espnId": "3975",
+      "nombre": "Gary Payton II",
+      "espnId": "3134903",
       "pos": "G",
       "estado": "Out",
-      "fantasy": "GTD",
+      "fantasy": "OUT",
       "fueraTemporada": false,
-      "lesion": "Abdomen",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-05T21:07Z",
-      "comentario": "Head coach Steve Kerr said Saturday that Curry (abdomen) will be listed as questionable for Monday's game against the Pelicans, Luca Evans of the San Francisco Chronicle reports.",
+      "lesion": "Knee",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T14:59Z",
+      "comentario": "Payton (knee) has been ruled out for Monday's game against the Pelicans.",
       "nivel": "out",
       "stats": {
-        "gp": 10,
-        "mpg": 26.3,
-        "ppg": 27.8,
-        "rpg": 3.7,
-        "apg": 3.9,
-        "spg": 0.9,
+        "gp": 19,
+        "mpg": 14.1,
+        "ppg": 5.1,
+        "rpg": 1.9,
+        "apg": 0.6,
+        "spg": 0.8,
         "bpg": 0.1
       },
-      "diasFuera": 22
+      "diasFuera": 0
     },
     {
       "equipo": "Golden State Warriors",
@@ -711,7 +711,7 @@
         "spg": 0.6,
         "bpg": 1.2
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Golden State Warriors",
@@ -736,7 +736,7 @@
         "spg": 1,
         "bpg": 0.6
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Golden State Warriors",
@@ -761,7 +761,7 @@
         "spg": 1.4,
         "bpg": 0.2
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Indiana Pacers",
@@ -770,7 +770,7 @@
       "espnId": "5157066",
       "pos": "G",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Knee",
       "regreso": "2026-12-10",
@@ -786,7 +786,7 @@
         "spg": 0.6,
         "bpg": 0.2
       },
-      "diasFuera": 7
+      "diasFuera": 8
     },
     {
       "equipo": "Indiana Pacers",
@@ -811,7 +811,7 @@
         "spg": 1.5,
         "bpg": 0.2
       },
-      "diasFuera": 3
+      "diasFuera": 4
     },
     {
       "equipo": "Indiana Pacers",
@@ -836,7 +836,7 @@
         "spg": 0,
         "bpg": 0
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "LA Clippers",
@@ -845,7 +845,7 @@
       "espnId": "5108024",
       "pos": "C",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Toe",
       "regreso": "2026-12-10",
@@ -861,7 +861,7 @@
         "spg": 0.4,
         "bpg": 0.8
       },
-      "diasFuera": 8
+      "diasFuera": 9
     },
     {
       "equipo": "LA Clippers",
@@ -873,7 +873,7 @@
       "fantasy": "OUT",
       "fueraTemporada": false,
       "lesion": "Knee",
-      "regreso": "2026-12-10",
+      "regreso": "2026-12-31",
       "fecha": "2026-10-15T01:03Z",
       "comentario": "Beal (knee) will not be ready for the start of the regular season, NBA writer Justin Russo reports.",
       "nivel": "out",
@@ -886,7 +886,7 @@
         "spg": 0.5,
         "bpg": 0
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "LA Clippers",
@@ -911,7 +911,57 @@
         "spg": 0.8,
         "bpg": 0.2
       },
-      "diasFuera": 22
+      "diasFuera": 23
+    },
+    {
+      "equipo": "Memphis Grizzlies",
+      "abrev": "MEM",
+      "nombre": "Cedric Coward",
+      "espnId": "4903027",
+      "pos": "F",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
+      "fueraTemporada": false,
+      "lesion": "Calf",
+      "regreso": "2026-12-08",
+      "fecha": "2026-12-07T23:14Z",
+      "comentario": "Coward (calf) is listed as questionable for Tuesday's game against the Spurs.",
+      "nivel": "duda",
+      "stats": {
+        "gp": 23,
+        "mpg": 28.9,
+        "ppg": 15.6,
+        "rpg": 8,
+        "apg": 3.2,
+        "spg": 1.3,
+        "bpg": 0.5
+      },
+      "diasFuera": 0
+    },
+    {
+      "equipo": "Memphis Grizzlies",
+      "abrev": "MEM",
+      "nombre": "Jerami Grant",
+      "espnId": "2991070",
+      "pos": "F",
+      "estado": "Out",
+      "fantasy": "GTD",
+      "fueraTemporada": false,
+      "lesion": "Calf",
+      "regreso": "2026-12-08",
+      "fecha": "2026-12-07T23:09Z",
+      "comentario": "Grant (calf) is listed as questionable for Tuesday's game against the Spurs.",
+      "nivel": "out",
+      "stats": {
+        "gp": 15,
+        "mpg": 22.3,
+        "ppg": 10.6,
+        "rpg": 1.7,
+        "apg": 1.8,
+        "spg": 0.5,
+        "bpg": 0.9
+      },
+      "diasFuera": 18
     },
     {
       "equipo": "Memphis Grizzlies",
@@ -924,8 +974,8 @@
       "fueraTemporada": false,
       "lesion": "Back",
       "regreso": "2026-12-08",
-      "fecha": "2026-11-24T23:04Z",
-      "comentario": "Pippen (back) is out for Wednesday's game against the Clippers.",
+      "fecha": "2026-12-07T23:08Z",
+      "comentario": "Pippen (back) is questionable for Tuesday's game against the Spurs.",
       "nivel": "out",
       "stats": {
         "gp": 5,
@@ -936,7 +986,32 @@
         "spg": 1,
         "bpg": 0.2
       },
-      "diasFuera": 22
+      "diasFuera": 23
+    },
+    {
+      "equipo": "Memphis Grizzlies",
+      "abrev": "MEM",
+      "nombre": "Ty Jerome",
+      "espnId": "4065733",
+      "pos": "G",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
+      "fueraTemporada": false,
+      "lesion": "Hamstring",
+      "regreso": "2026-12-08",
+      "fecha": "2026-12-07T23:07Z",
+      "comentario": "Jerome (hamstring) is questionable for Tuesday's game against the Spurs.",
+      "nivel": "duda",
+      "stats": {
+        "gp": 19,
+        "mpg": 29.2,
+        "ppg": 21.9,
+        "rpg": 3.4,
+        "apg": 4.8,
+        "spg": 1.1,
+        "bpg": 0.2
+      },
+      "diasFuera": 0
     },
     {
       "equipo": "Memphis Grizzlies",
@@ -961,32 +1036,7 @@
         "spg": 0.8,
         "bpg": 0.8
       },
-      "diasFuera": 15
-    },
-    {
-      "equipo": "Memphis Grizzlies",
-      "abrev": "MEM",
-      "nombre": "Jerami Grant",
-      "espnId": "2991070",
-      "pos": "F",
-      "estado": "Out",
-      "fantasy": "GTD",
-      "fueraTemporada": false,
-      "lesion": "Calf",
-      "regreso": "2026-12-08",
-      "fecha": "2026-11-23T04:04Z",
-      "comentario": "Grant was diagnosed with a grade 1 left calf strain and will be re-evaluated in two weeks.",
-      "nivel": "out",
-      "stats": {
-        "gp": 15,
-        "mpg": 22.3,
-        "ppg": 10.6,
-        "rpg": 1.7,
-        "apg": 1.8,
-        "spg": 0.5,
-        "bpg": 0.9
-      },
-      "diasFuera": 16
+      "diasFuera": 17
     },
     {
       "equipo": "Memphis Grizzlies",
@@ -1011,7 +1061,7 @@
         "spg": 0.3,
         "bpg": 0.4
       },
-      "diasFuera": 21
+      "diasFuera": 22
     },
     {
       "equipo": "Memphis Grizzlies",
@@ -1028,32 +1078,7 @@
       "comentario": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports.",
       "nivel": "out",
       "stats": null,
-      "diasFuera": 22
-    },
-    {
-      "equipo": "Miami Heat",
-      "abrev": "MIA",
-      "nombre": "Pelle Larsson",
-      "espnId": "4601025",
-      "pos": "G",
-      "estado": "Day-To-Day",
-      "fantasy": "GTD",
-      "fueraTemporada": false,
-      "lesion": "Ankle",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T20:52Z",
-      "comentario": "Larsson (ankle) is questionable for Monday's game against the Pacers.",
-      "nivel": "duda",
-      "stats": {
-        "gp": 18,
-        "mpg": 28,
-        "ppg": 10.8,
-        "rpg": 3,
-        "apg": 3.3,
-        "spg": 1.1,
-        "bpg": 0.1
-      },
-      "diasFuera": 5
+      "diasFuera": 23
     },
     {
       "equipo": "Miami Heat",
@@ -1065,10 +1090,10 @@
       "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Toe",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T20:51Z",
-      "comentario": "Antetokounmpo (toe) is listed as questionable for Monday's game against the Pacers.",
-      "nivel": "duda",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-08T02:33Z",
+      "comentario": "Antetokounmpo (toe) has been ruled out for Monday's game against the Pacers.",
+      "nivel": "out",
       "stats": {
         "gp": 20,
         "mpg": 32.4,
@@ -1077,6 +1102,31 @@
         "apg": 5.1,
         "spg": 0.9,
         "bpg": 1.2
+      },
+      "diasFuera": 1
+    },
+    {
+      "equipo": "Miami Heat",
+      "abrev": "MIA",
+      "nombre": "Klay Thompson",
+      "espnId": "6475",
+      "pos": "G",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
+      "fueraTemporada": false,
+      "lesion": "Ankle",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-08T02:21Z",
+      "comentario": "Thompson will not return to Monday's game against the Pacers after rolling his left ankle.",
+      "nivel": "dia_a_dia",
+      "stats": {
+        "gp": 20,
+        "mpg": 25,
+        "ppg": 14.9,
+        "rpg": 1.9,
+        "apg": 2.2,
+        "spg": 0.4,
+        "bpg": 0.7
       },
       "diasFuera": 0
     },
@@ -1103,7 +1153,57 @@
         "spg": 0.5,
         "bpg": 2.3
       },
-      "diasFuera": 7
+      "diasFuera": 8
+    },
+    {
+      "equipo": "Minnesota Timberwolves",
+      "abrev": "MIN",
+      "nombre": "Donte DiVincenzo",
+      "espnId": "3934673",
+      "pos": "G",
+      "estado": "Out",
+      "fantasy": "OUT",
+      "fueraTemporada": false,
+      "lesion": "Achilles",
+      "regreso": "2027-01-03",
+      "fecha": "2026-12-07T20:00Z",
+      "comentario": "DiVincenzo (Achilles) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+      "nivel": "out",
+      "stats": {
+        "gp": 82,
+        "mpg": 30.4,
+        "ppg": 12.2,
+        "rpg": 4.1,
+        "apg": 3.8,
+        "spg": 1.3,
+        "bpg": 0.4
+      },
+      "diasFuera": 23
+    },
+    {
+      "equipo": "Minnesota Timberwolves",
+      "abrev": "MIN",
+      "nombre": "Jaylen Clark",
+      "espnId": "4432247",
+      "pos": "G",
+      "estado": "Out",
+      "fantasy": "GTD",
+      "fueraTemporada": false,
+      "lesion": "Hamstring",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T19:55Z",
+      "comentario": "Clark (hamstring) was recalled from the G League's Iowa Wolves by Minnesota on Monday.",
+      "nivel": "out",
+      "stats": {
+        "gp": 12,
+        "mpg": 13.6,
+        "ppg": 4.5,
+        "rpg": 2.1,
+        "apg": 0.8,
+        "spg": 0.9,
+        "bpg": 0.2
+      },
+      "diasFuera": 22
     },
     {
       "equipo": "Minnesota Timberwolves",
@@ -1111,12 +1211,12 @@
       "nombre": "Jaden McDaniels",
       "espnId": "4431671",
       "pos": "F",
-      "estado": "Out",
-      "fantasy": "OUT",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Illness",
       "regreso": "2026-12-10",
-      "fecha": "2026-12-06T22:25Z",
+      "fecha": "2026-12-07T03:11Z",
       "comentario": "McDaniels (illness) has been ruled out for Sunday's game against the Clippers.",
       "nivel": "out",
       "stats": {
@@ -1128,7 +1228,7 @@
         "spg": 1.3,
         "bpg": 0.9
       },
-      "diasFuera": 0
+      "diasFuera": 1
     },
     {
       "equipo": "Minnesota Timberwolves",
@@ -1137,7 +1237,7 @@
       "espnId": "4432816",
       "pos": "G",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Ankle",
       "regreso": "2026-12-10",
@@ -1153,57 +1253,7 @@
         "spg": 1.6,
         "bpg": 0.2
       },
-      "diasFuera": 10
-    },
-    {
-      "equipo": "Minnesota Timberwolves",
-      "abrev": "MIN",
-      "nombre": "Jaylen Clark",
-      "espnId": "4432247",
-      "pos": "G",
-      "estado": "Out",
-      "fantasy": "OUT",
-      "fueraTemporada": false,
-      "lesion": "Hamstring",
-      "regreso": "2026-12-10",
-      "fecha": "2026-11-29T19:07Z",
-      "comentario": "Clark (hamstring) has begun individual on-court workouts and will be re-evaluated in 10 days.",
-      "nivel": "out",
-      "stats": {
-        "gp": 12,
-        "mpg": 13.6,
-        "ppg": 4.5,
-        "rpg": 2.1,
-        "apg": 0.8,
-        "spg": 0.9,
-        "bpg": 0.2
-      },
-      "diasFuera": 21
-    },
-    {
-      "equipo": "Minnesota Timberwolves",
-      "abrev": "MIN",
-      "nombre": "Donte DiVincenzo",
-      "espnId": "3934673",
-      "pos": "G",
-      "estado": "Out",
-      "fantasy": "OUT",
-      "fueraTemporada": false,
-      "lesion": "Achilles",
-      "regreso": "2027-01-03",
-      "fecha": "2026-11-24T17:10Z",
-      "comentario": "DiVincenzo (Achilles) has been cleared for team basketball activities and is targeting a return to game action in January, Jon Krawczynski of The Athletic reports.",
-      "nivel": "out",
-      "stats": {
-        "gp": 82,
-        "mpg": 30.4,
-        "ppg": 12.2,
-        "rpg": 4.1,
-        "apg": 3.8,
-        "spg": 1.3,
-        "bpg": 0.4
-      },
-      "diasFuera": 22
+      "diasFuera": 12
     },
     {
       "equipo": "Minnesota Timberwolves",
@@ -1228,32 +1278,7 @@
         "spg": 2,
         "bpg": 0.8
       },
-      "diasFuera": 22
-    },
-    {
-      "equipo": "New Orleans Pelicans",
-      "abrev": "NO",
-      "nombre": "Bennedict Mathurin",
-      "espnId": "4683634",
-      "pos": "G",
-      "estado": "Day-To-Day",
-      "fantasy": "GTD",
-      "fueraTemporada": false,
-      "lesion": "Foot",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T21:29Z",
-      "comentario": "Mathurin (foot) is questionable to play in Monday's game against the Warriors.",
-      "nivel": "duda",
-      "stats": {
-        "gp": 13,
-        "mpg": 14.5,
-        "ppg": 5.1,
-        "rpg": 1.6,
-        "apg": 1.1,
-        "spg": 0.3,
-        "bpg": 0
-      },
-      "diasFuera": 21
+      "diasFuera": 23
     },
     {
       "equipo": "New Orleans Pelicans",
@@ -1261,14 +1286,14 @@
       "nombre": "Karlo Matkovic",
       "espnId": "4997538",
       "pos": "F",
-      "estado": "Day-To-Day",
-      "fantasy": "GTD",
+      "estado": "Out",
+      "fantasy": "OUT",
       "fueraTemporada": false,
       "lesion": "Achilles",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T21:27Z",
-      "comentario": "Matkovic (Achilles) is listed as probable for Monday's game against the Warriors.",
-      "nivel": "probable",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T17:38Z",
+      "comentario": "Matkovic (Achilles) has been ruled out for Monday's game against Golden State.",
+      "nivel": "out",
       "stats": {
         "gp": 20,
         "mpg": 16,
@@ -1278,7 +1303,32 @@
         "spg": 0.5,
         "bpg": 0.5
       },
-      "diasFuera": 0
+      "diasFuera": 1
+    },
+    {
+      "equipo": "New Orleans Pelicans",
+      "abrev": "NO",
+      "nombre": "Bennedict Mathurin",
+      "espnId": "4683634",
+      "pos": "G",
+      "estado": "Out",
+      "fantasy": "OUT",
+      "fueraTemporada": false,
+      "lesion": "Foot",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T17:38Z",
+      "comentario": "Mathurin (foot) has been ruled out for Monday's game against the Warriors.",
+      "nivel": "out",
+      "stats": {
+        "gp": 13,
+        "mpg": 14.5,
+        "ppg": 5.1,
+        "rpg": 1.6,
+        "apg": 1.1,
+        "spg": 0.3,
+        "bpg": 0
+      },
+      "diasFuera": 23
     },
     {
       "equipo": "New Orleans Pelicans",
@@ -1290,7 +1340,7 @@
       "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Knee",
-      "regreso": "2026-12-06",
+      "regreso": "2026-12-11",
       "fecha": "2026-11-25T16:11Z",
       "comentario": "The Pelicans transferred Reese from the G League's Laketown Squadron, and he will be available for New Orleans' game against the Warriors on Monday.",
       "nivel": "dia_a_dia",
@@ -1303,7 +1353,32 @@
         "spg": 0.2,
         "bpg": 0.3
       },
-      "diasFuera": 10
+      "diasFuera": 12
+    },
+    {
+      "equipo": "New York Knicks",
+      "abrev": "NY",
+      "nombre": "Dalton Knecht",
+      "espnId": "4897943",
+      "pos": "F",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
+      "fueraTemporada": false,
+      "lesion": "Knee",
+      "regreso": "2026-12-08",
+      "fecha": "2026-12-07T16:31Z",
+      "comentario": "Knecht ended Wednesday's 135-105 win over the Bulls with 10 points (4-6 FG, 2-4 3Pt), seven rebounds, one assist and one block in 16 minutes.",
+      "nivel": "dia_a_dia",
+      "stats": {
+        "gp": 4,
+        "mpg": 8,
+        "ppg": 3.3,
+        "rpg": 1.8,
+        "apg": 0.3,
+        "spg": 0,
+        "bpg": 0.3
+      },
+      "diasFuera": 0
     },
     {
       "equipo": "New York Knicks",
@@ -1311,12 +1386,12 @@
       "nombre": "OG Anunoby",
       "espnId": "3934719",
       "pos": "F",
-      "estado": "Out",
-      "fantasy": "OUT",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Hamstring",
       "regreso": "2026-12-10",
-      "fecha": "2026-12-06T21:31Z",
+      "fecha": "2026-12-07T03:10Z",
       "comentario": "Anunoby (hamstring) has been ruled out for Sunday's game against the Wizards, Stefan Bondy of The New York Post reports.",
       "nivel": "out",
       "stats": {
@@ -1328,7 +1403,7 @@
         "spg": 1.4,
         "bpg": 1
       },
-      "diasFuera": 1
+      "diasFuera": 2
     },
     {
       "equipo": "New York Knicks",
@@ -1337,7 +1412,7 @@
       "espnId": "2528426",
       "pos": "G",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Foot",
       "regreso": "2026-12-10",
@@ -1353,32 +1428,7 @@
         "spg": 0.2,
         "bpg": 0.2
       },
-      "diasFuera": 15
-    },
-    {
-      "equipo": "New York Knicks",
-      "abrev": "NY",
-      "nombre": "Jaden Akins",
-      "espnId": "4683730",
-      "pos": "G",
-      "estado": "Day-To-Day",
-      "fantasy": "GTD",
-      "fueraTemporada": false,
-      "lesion": "Ankle",
-      "regreso": "2026-12-06",
-      "fecha": "2026-12-05T16:09Z",
-      "comentario": "",
-      "nivel": "dia_a_dia",
-      "stats": {
-        "gp": 2,
-        "mpg": 1,
-        "ppg": 0,
-        "rpg": 0,
-        "apg": 0,
-        "spg": 0,
-        "bpg": 0
-      },
-      "diasFuera": 1
+      "diasFuera": 17
     },
     {
       "equipo": "Oklahoma City Thunder",
@@ -1387,7 +1437,7 @@
       "espnId": "4432823",
       "pos": "F",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Back",
       "regreso": "2026-12-10",
@@ -1403,7 +1453,7 @@
         "spg": 0.3,
         "bpg": 0.1
       },
-      "diasFuera": 14
+      "diasFuera": 16
     },
     {
       "equipo": "Oklahoma City Thunder",
@@ -1428,7 +1478,7 @@
         "spg": 1.3,
         "bpg": 0.7
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Oklahoma City Thunder",
@@ -1445,7 +1495,7 @@
       "comentario": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expected to return to on-court activities in 6-8 weeks, Steve McGehee of News 9 Oklahoma City reports.",
       "nivel": "out",
       "stats": null,
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Oklahoma City Thunder",
@@ -1470,7 +1520,7 @@
         "spg": 2.3,
         "bpg": 0
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Oklahoma City Thunder",
@@ -1495,7 +1545,7 @@
         "spg": 0.7,
         "bpg": 3
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Orlando Magic",
@@ -1512,7 +1562,7 @@
       "comentario": "Nelson (ankle) has been ruled out for Sunday's game against Cleveland.",
       "nivel": "out",
       "stats": null,
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Orlando Magic",
@@ -1537,7 +1587,7 @@
         "spg": 0.5,
         "bpg": 0.3
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Orlando Magic",
@@ -1562,7 +1612,7 @@
         "spg": 0.4,
         "bpg": 0.6
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Orlando Magic",
@@ -1587,7 +1637,7 @@
         "spg": 1,
         "bpg": 0
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Philadelphia 76ers",
@@ -1598,10 +1648,10 @@
       "estado": "Out",
       "fantasy": "GTD",
       "fueraTemporada": false,
-      "lesion": "Hamstring",
+      "lesion": "Illness",
       "regreso": "2026-12-10",
-      "fecha": "2026-12-03T22:07Z",
-      "comentario": "Wade (hamstring) has been ruled out for Friday's game against Atlanta.",
+      "fecha": "2026-12-07T17:57Z",
+      "comentario": "Wade (illness) did not participate in Monday's practice, per Kyle Neubeck of AllPHLY.com",
       "nivel": "out",
       "stats": {
         "gp": 15,
@@ -1612,7 +1662,7 @@
         "spg": 1.1,
         "bpg": 0.5
       },
-      "diasFuera": 8
+      "diasFuera": 9
     },
     {
       "equipo": "Philadelphia 76ers",
@@ -1625,8 +1675,8 @@
       "fueraTemporada": false,
       "lesion": "Hamstring",
       "regreso": "2026-12-10",
-      "fecha": "2026-12-03T22:04Z",
-      "comentario": "Brown (hamstring) is out for Friday's game against Atlanta.",
+      "fecha": "2026-12-07T17:56Z",
+      "comentario": "Brown (hamstring) didn't participate in Monday's practice, Kyle Neubeck of AllPHLY.com reports.",
       "nivel": "out",
       "stats": {
         "gp": 16,
@@ -1637,7 +1687,7 @@
         "spg": 1.3,
         "bpg": 0.4
       },
-      "diasFuera": 10
+      "diasFuera": 12
     },
     {
       "equipo": "Philadelphia 76ers",
@@ -1662,7 +1712,7 @@
         "spg": 0.2,
         "bpg": 0.5
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Phoenix Suns",
@@ -1671,7 +1721,7 @@
       "espnId": "3907497",
       "pos": "G",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Not Injury Related",
       "regreso": "2026-12-10",
@@ -1687,7 +1737,7 @@
         "spg": 1.6,
         "bpg": 0.6
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Phoenix Suns",
@@ -1712,7 +1762,7 @@
         "spg": 0.9,
         "bpg": 0.9
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Portland Trail Blazers",
@@ -1737,7 +1787,7 @@
         "spg": 1.2,
         "bpg": 0.2
       },
-      "diasFuera": 1
+      "diasFuera": 2
     },
     {
       "equipo": "Portland Trail Blazers",
@@ -1762,7 +1812,7 @@
         "spg": 0.3,
         "bpg": 0.1
       },
-      "diasFuera": 7
+      "diasFuera": 8
     },
     {
       "equipo": "Portland Trail Blazers",
@@ -1787,7 +1837,7 @@
         "spg": 0.7,
         "bpg": 0.2
       },
-      "diasFuera": 9
+      "diasFuera": 10
     },
     {
       "equipo": "Portland Trail Blazers",
@@ -1812,7 +1862,7 @@
         "spg": 0.4,
         "bpg": 0
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Portland Trail Blazers",
@@ -1837,7 +1887,7 @@
         "spg": 1.4,
         "bpg": 0.1
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Sacramento Kings",
@@ -1862,7 +1912,7 @@
         "spg": 1,
         "bpg": 0.5
       },
-      "diasFuera": 10
+      "diasFuera": 12
     },
     {
       "equipo": "Sacramento Kings",
@@ -1887,7 +1937,7 @@
         "spg": 0.7,
         "bpg": 0.5
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "San Antonio Spurs",
@@ -1896,12 +1946,12 @@
       "espnId": "6440",
       "pos": "F",
       "estado": "Out",
-      "fantasy": "GTD",
+      "fantasy": "OUT",
       "fueraTemporada": false,
       "lesion": "Calf",
-      "regreso": "2026-12-08",
-      "fecha": "2026-12-06T18:52Z",
-      "comentario": "Harris (calf) was a full participant in Sunday's practice, Tom Orsborn of the San Antonio Express-News reports.",
+      "regreso": "2026-12-13",
+      "fecha": "2026-12-07T22:59Z",
+      "comentario": "Harris (calf) is out for Tuesday's game against Memphis, Paul Garcia of ProjectSpurs.com reports.",
       "nivel": "out",
       "stats": {
         "gp": 63,
@@ -1912,7 +1962,7 @@
         "spg": 0.9,
         "bpg": 0.4
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "San Antonio Spurs",
@@ -1929,32 +1979,7 @@
       "comentario": "Quaintance (knee) has been ruled out for Friday's game against the Mavericks.",
       "nivel": "out",
       "stats": null,
-      "diasFuera": 22
-    },
-    {
-      "equipo": "Toronto Raptors",
-      "abrev": "TOR",
-      "nombre": "Trayce Jackson-Davis",
-      "espnId": "4431684",
-      "pos": "F",
-      "estado": "Out",
-      "fantasy": "OUT",
-      "fueraTemporada": false,
-      "lesion": "Ankle",
-      "regreso": "2026-12-10",
-      "fecha": "2026-12-06T21:14Z",
-      "comentario": "Jackson-Davis (ankle) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
-      "nivel": "out",
-      "stats": {
-        "gp": 15,
-        "mpg": 8.7,
-        "ppg": 3.3,
-        "rpg": 2.9,
-        "apg": 0.5,
-        "spg": 0.7,
-        "bpg": 0.5
-      },
-      "diasFuera": 3
+      "diasFuera": 23
     },
     {
       "equipo": "Toronto Raptors",
@@ -1966,9 +1991,9 @@
       "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Hamstring",
-      "regreso": "2026-12-07",
-      "fecha": "2026-12-06T21:14Z",
-      "comentario": "Barrett (hamstring) is listed as questionable for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
+      "regreso": "2026-12-10",
+      "fecha": "2026-12-07T22:57Z",
+      "comentario": "Barrett (hamstring) has been ruled out for Monday's game against the Hornets, Blake Murphy of Sportsnet.ca reports.",
       "nivel": "out",
       "stats": {
         "gp": 14,
@@ -1979,7 +2004,32 @@
         "spg": 0.4,
         "bpg": 0.5
       },
-      "diasFuera": 18
+      "diasFuera": 19
+    },
+    {
+      "equipo": "Toronto Raptors",
+      "abrev": "TOR",
+      "nombre": "Trayce Jackson-Davis",
+      "espnId": "4431684",
+      "pos": "F",
+      "estado": "Out",
+      "fantasy": "OUT",
+      "fueraTemporada": false,
+      "lesion": "Ankle",
+      "regreso": "2026-12-22",
+      "fecha": "2026-12-07T15:38Z",
+      "comentario": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports.",
+      "nivel": "out",
+      "stats": {
+        "gp": 15,
+        "mpg": 8.7,
+        "ppg": 3.3,
+        "rpg": 2.9,
+        "apg": 0.5,
+        "spg": 0.7,
+        "bpg": 0.5
+      },
+      "diasFuera": 4
     },
     {
       "equipo": "Toronto Raptors",
@@ -2004,7 +2054,7 @@
         "spg": 3.5,
         "bpg": 0.5
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Utah Jazz",
@@ -2013,7 +2063,7 @@
       "espnId": "3133602",
       "pos": "G",
       "estado": "Out",
-      "fantasy": "OUT",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Calf",
       "regreso": "2026-12-10",
@@ -2029,7 +2079,7 @@
         "spg": 0.6,
         "bpg": 0
       },
-      "diasFuera": 7
+      "diasFuera": 8
     },
     {
       "equipo": "Utah Jazz",
@@ -2054,7 +2104,7 @@
         "spg": 0.5,
         "bpg": 0.2
       },
-      "diasFuera": 4
+      "diasFuera": 5
     },
     {
       "equipo": "Utah Jazz",
@@ -2079,7 +2129,7 @@
         "spg": 0.6,
         "bpg": 0.6
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Utah Jazz",
@@ -2104,7 +2154,7 @@
         "spg": 0.3,
         "bpg": 1.3
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Washington Wizards",
@@ -2112,12 +2162,12 @@
       "nombre": "Deandre Ayton",
       "espnId": "4278129",
       "pos": "C",
-      "estado": "Out",
-      "fantasy": "OUT",
+      "estado": "Day-To-Day",
+      "fantasy": "GTD",
       "fueraTemporada": false,
       "lesion": "Illness",
       "regreso": "2026-12-10",
-      "fecha": "2026-12-06T17:18Z",
+      "fecha": "2026-12-07T03:10Z",
       "comentario": "Ayton (illness) has been ruled out for Sunday's game against the Knicks.",
       "nivel": "out",
       "stats": {
@@ -2129,7 +2179,7 @@
         "spg": 0.1,
         "bpg": 0.3
       },
-      "diasFuera": 1
+      "diasFuera": 2
     },
     {
       "equipo": "Washington Wizards",
@@ -2154,7 +2204,7 @@
         "spg": 0.5,
         "bpg": 0.7
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Washington Wizards",
@@ -2179,7 +2229,7 @@
         "spg": 0,
         "bpg": 0
       },
-      "diasFuera": 7
+      "diasFuera": 8
     },
     {
       "equipo": "Washington Wizards",
@@ -2204,7 +2254,7 @@
         "spg": 0.5,
         "bpg": 0.5
       },
-      "diasFuera": 22
+      "diasFuera": 23
     },
     {
       "equipo": "Washington Wizards",
@@ -2229,8 +2279,8 @@
         "spg": 1.1,
         "bpg": 0.5
       },
-      "diasFuera": 22
+      "diasFuera": 23
     }
   ],
-  "enriquecido": "2026-12-06T22:46:56.221Z"
+  "enriquecido": "2026-12-08T05:00:07.218Z"
 }

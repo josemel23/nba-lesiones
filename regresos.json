@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T22:46:56.221Z",
+  "actualizado": "2026-12-08T05:00:07.218Z",
   "regresos": [
     {
       "espnId": "1966",
@@ -17,6 +17,24 @@
         "apg": 6.8,
         "spg": 1.1,
         "bpg": 0.6
+      }
+    },
+    {
+      "espnId": "3975",
+      "nombre": "Stephen Curry",
+      "equipo": "Golden State Warriors",
+      "abrev": "GS",
+      "pos": "G",
+      "regresoReal": "2026-12-08T05:00:07.218Z",
+      "diasFuera": 23,
+      "stats": {
+        "gp": 10,
+        "mpg": 26.3,
+        "ppg": 27.8,
+        "rpg": 3.7,
+        "apg": 3.9,
+        "spg": 0.9,
+        "bpg": 0.1
       }
     },
     {
@@ -344,42 +362,6 @@
       }
     },
     {
-      "espnId": "3078576",
-      "nombre": "Derrick White",
-      "equipo": "Boston Celtics",
-      "abrev": "BOS",
-      "pos": "G",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 15,
-        "mpg": 29.9,
-        "ppg": 12.7,
-        "rpg": 3,
-        "apg": 5,
-        "spg": 1.1,
-        "bpg": 0.7
-      }
-    },
-    {
-      "espnId": "3102529",
-      "nombre": "Clint Capela",
-      "equipo": "Houston Rockets",
-      "abrev": "HOU",
-      "pos": "C",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 8,
-      "stats": {
-        "gp": 6,
-        "mpg": 14.2,
-        "ppg": 3.2,
-        "rpg": 5.2,
-        "apg": 1.7,
-        "spg": 0.8,
-        "bpg": 0.7
-      }
-    },
-    {
       "espnId": "3102530",
       "nombre": "Jusuf Nurkic",
       "equipo": "Utah Jazz",
@@ -506,24 +488,6 @@
       }
     },
     {
-      "espnId": "3149673",
-      "nombre": "Pascal Siakam",
-      "equipo": "Indiana Pacers",
-      "abrev": "IND",
-      "pos": "F",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 15,
-        "mpg": 32.1,
-        "ppg": 23,
-        "rpg": 6.1,
-        "apg": 3.8,
-        "spg": 1,
-        "bpg": 0.1
-      }
-    },
-    {
       "espnId": "3157465",
       "nombre": "Duncan Robinson",
       "equipo": "Detroit Pistons",
@@ -593,42 +557,6 @@
         "apg": 5.9,
         "spg": 0.8,
         "bpg": 0.3
-      }
-    },
-    {
-      "espnId": "3936299",
-      "nombre": "Jamal Murray",
-      "equipo": "Denver Nuggets",
-      "abrev": "DEN",
-      "pos": "G",
-      "regresoReal": "2026-12-02T13:51:42.737Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 18,
-        "mpg": 36.7,
-        "ppg": 25.9,
-        "rpg": 4.7,
-        "apg": 5.3,
-        "spg": 1.3,
-        "bpg": 0.9
-      }
-    },
-    {
-      "espnId": "4065648",
-      "nombre": "Jayson Tatum",
-      "equipo": "Boston Celtics",
-      "abrev": "BOS",
-      "pos": "F",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 14,
-        "mpg": 34.1,
-        "ppg": 26.4,
-        "rpg": 6.6,
-        "apg": 6.8,
-        "spg": 0.7,
-        "bpg": 0.7
       }
     },
     {
@@ -812,42 +740,6 @@
       }
     },
     {
-      "espnId": "4278067",
-      "nombre": "Nic Claxton",
-      "equipo": "Chicago Bulls",
-      "abrev": "CHI",
-      "pos": "C",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 6,
-        "mpg": 20.5,
-        "ppg": 9.3,
-        "rpg": 4.8,
-        "apg": 1.7,
-        "spg": 0.3,
-        "bpg": 1
-      }
-    },
-    {
-      "espnId": "4278073",
-      "nombre": "Shai Gilgeous-Alexander",
-      "equipo": "Oklahoma City Thunder",
-      "abrev": "OKC",
-      "pos": "G",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 16,
-        "mpg": 33.4,
-        "ppg": 31.7,
-        "rpg": 4.1,
-        "apg": 4.5,
-        "spg": 0.9,
-        "bpg": 0.9
-      }
-    },
-    {
       "espnId": "4278078",
       "nombre": "P.J. Washington",
       "equipo": "Dallas Mavericks",
@@ -917,6 +809,24 @@
         "apg": 2.8,
         "spg": 1.7,
         "bpg": 0.6
+      }
+    },
+    {
+      "espnId": "4395651",
+      "nombre": "Coby White",
+      "equipo": "Charlotte Hornets",
+      "abrev": "CHA",
+      "pos": "G",
+      "regresoReal": "2026-12-08T05:00:07.218Z",
+      "diasFuera": 1,
+      "stats": {
+        "gp": 13,
+        "mpg": 23.6,
+        "ppg": 17.4,
+        "rpg": 2.6,
+        "apg": 3.8,
+        "spg": 0.7,
+        "bpg": 0.4
       }
     },
     {
@@ -1154,24 +1064,6 @@
       }
     },
     {
-      "espnId": "4431687",
-      "nombre": "Patrick Williams",
-      "equipo": "Chicago Bulls",
-      "abrev": "CHI",
-      "pos": "F",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 0,
-      "stats": {
-        "gp": 8,
-        "mpg": 21.5,
-        "ppg": 6.9,
-        "rpg": 2.9,
-        "apg": 1.9,
-        "spg": 0.8,
-        "bpg": 0.6
-      }
-    },
-    {
       "espnId": "4431767",
       "nombre": "Christian Braun",
       "equipo": "Denver Nuggets",
@@ -1190,24 +1082,6 @@
       }
     },
     {
-      "espnId": "4431772",
-      "nombre": "Myron Gardner",
-      "equipo": "Miami Heat",
-      "abrev": "MIA",
-      "pos": "F",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 5,
-      "stats": {
-        "gp": 9,
-        "mpg": 10,
-        "ppg": 3,
-        "rpg": 2.3,
-        "apg": 1.1,
-        "spg": 0,
-        "bpg": 0.3
-      }
-    },
-    {
       "espnId": "4431823",
       "nombre": "Miles McBride",
       "equipo": "New York Knicks",
@@ -1223,24 +1097,6 @@
         "apg": 1,
         "spg": 0.6,
         "bpg": 0.3
-      }
-    },
-    {
-      "espnId": "4432181",
-      "nombre": "Julian Strawther",
-      "equipo": "Denver Nuggets",
-      "abrev": "DEN",
-      "pos": "G",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 9,
-      "stats": {
-        "gp": 57,
-        "mpg": 15.1,
-        "ppg": 7.2,
-        "rpg": 2,
-        "apg": 1.1,
-        "spg": 0.4,
-        "bpg": 0.1
       }
     },
     {
@@ -1344,24 +1200,6 @@
       }
     },
     {
-      "espnId": "4433287",
-      "nombre": "Brandon Miller",
-      "equipo": "Charlotte Hornets",
-      "abrev": "CHA",
-      "pos": "F",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 13,
-        "mpg": 30.8,
-        "ppg": 19.8,
-        "rpg": 4.8,
-        "apg": 2.5,
-        "spg": 1,
-        "bpg": 0.6
-      }
-    },
-    {
       "espnId": "4437244",
       "nombre": "Jalen Green",
       "equipo": "New Orleans Pelicans",
@@ -1395,24 +1233,6 @@
         "apg": 1.3,
         "spg": 0.4,
         "bpg": 1.1
-      }
-    },
-    {
-      "espnId": "4576086",
-      "nombre": "Bryce McGowens",
-      "equipo": "New Orleans Pelicans",
-      "abrev": "NO",
-      "pos": "G",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 9,
-      "stats": {
-        "gp": 7,
-        "mpg": 10.6,
-        "ppg": 3.7,
-        "rpg": 0.7,
-        "apg": 0.6,
-        "spg": 1.1,
-        "bpg": 0.3
       }
     },
     {
@@ -1470,6 +1290,24 @@
       }
     },
     {
+      "espnId": "4601025",
+      "nombre": "Pelle Larsson",
+      "equipo": "Miami Heat",
+      "abrev": "MIA",
+      "pos": "G",
+      "regresoReal": "2026-12-08T05:00:07.218Z",
+      "diasFuera": 7,
+      "stats": {
+        "gp": 18,
+        "mpg": 28,
+        "ppg": 10.8,
+        "rpg": 3,
+        "apg": 3.3,
+        "spg": 1.1,
+        "bpg": 0.1
+      }
+    },
+    {
       "espnId": "4602025",
       "nombre": "Sion James",
       "equipo": "Charlotte Hornets",
@@ -1506,21 +1344,21 @@
       }
     },
     {
-      "espnId": "4683747",
-      "nombre": "Jaylon Tyson",
-      "equipo": "Cleveland Cavaliers",
-      "abrev": "CLE",
+      "espnId": "4683730",
+      "nombre": "Jaden Akins",
+      "equipo": "New York Knicks",
+      "abrev": "NY",
       "pos": "G",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 8,
+      "regresoReal": "2026-12-08T05:00:07.218Z",
+      "diasFuera": 2,
       "stats": {
-        "gp": 8,
-        "mpg": 23.8,
-        "ppg": 9.5,
-        "rpg": 3.1,
-        "apg": 2.5,
-        "spg": 0.5,
-        "bpg": 0.4
+        "gp": 2,
+        "mpg": 1,
+        "ppg": 0,
+        "rpg": 0,
+        "apg": 0,
+        "spg": 0,
+        "bpg": 0
       }
     },
     {
@@ -1557,24 +1395,6 @@
         "apg": 0.8,
         "spg": 0.4,
         "bpg": 0.1
-      }
-    },
-    {
-      "espnId": "4702670",
-      "nombre": "Grant Nelson",
-      "equipo": "Brooklyn Nets",
-      "abrev": "BKN",
-      "pos": "F",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 4,
-      "stats": {
-        "gp": 4,
-        "mpg": 8.8,
-        "ppg": 4.3,
-        "rpg": 1.5,
-        "apg": 1.3,
-        "spg": 0.3,
-        "bpg": 1.3
       }
     },
     {
@@ -1632,24 +1452,6 @@
       }
     },
     {
-      "espnId": "4781746",
-      "nombre": "Javon Small",
-      "equipo": "Memphis Grizzlies",
-      "abrev": "MEM",
-      "pos": "G",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 9,
-        "mpg": 22.1,
-        "ppg": 9.6,
-        "rpg": 3.1,
-        "apg": 5.6,
-        "spg": 0.2,
-        "bpg": 0.1
-      }
-    },
-    {
       "espnId": "4845367",
       "nombre": "Stephon Castle",
       "equipo": "San Antonio Spurs",
@@ -1668,24 +1470,6 @@
       }
     },
     {
-      "espnId": "4845374",
-      "nombre": "Bub Carrington",
-      "equipo": "Washington Wizards",
-      "abrev": "WSH",
-      "pos": "G",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 0,
-      "stats": {
-        "gp": 16,
-        "mpg": 16.8,
-        "ppg": 4.8,
-        "rpg": 1.3,
-        "apg": 1.9,
-        "spg": 0.5,
-        "bpg": 0.1
-      }
-    },
-    {
       "espnId": "4870562",
       "nombre": "Dominick Barlow",
       "equipo": "Philadelphia 76ers",
@@ -1701,60 +1485,6 @@
         "apg": 0.6,
         "spg": 1.2,
         "bpg": 1.2
-      }
-    },
-    {
-      "espnId": "4871145",
-      "nombre": "Josh Giddey",
-      "equipo": "Chicago Bulls",
-      "abrev": "CHI",
-      "pos": "G",
-      "regresoReal": "2026-12-02T13:51:42.737Z",
-      "diasFuera": 4,
-      "stats": {
-        "gp": 18,
-        "mpg": 28.5,
-        "ppg": 10.4,
-        "rpg": 6.4,
-        "apg": 9.2,
-        "spg": 0.4,
-        "bpg": 0.6
-      }
-    },
-    {
-      "espnId": "4888725",
-      "nombre": "Ryan Dunn",
-      "equipo": "Phoenix Suns",
-      "abrev": "PHX",
-      "pos": "F",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 15,
-        "mpg": 16.3,
-        "ppg": 4.8,
-        "rpg": 4.1,
-        "apg": 1.1,
-        "spg": 0.5,
-        "bpg": 0.5
-      }
-    },
-    {
-      "espnId": "4896372",
-      "nombre": "Walter Clayton Jr.",
-      "equipo": "Dallas Mavericks",
-      "abrev": "DAL",
-      "pos": "G",
-      "regresoReal": "2026-11-23T03:26:06.221Z",
-      "diasFuera": 5,
-      "stats": {
-        "gp": 15,
-        "mpg": 18.3,
-        "ppg": 7.7,
-        "rpg": 3.1,
-        "apg": 3.4,
-        "spg": 0.6,
-        "bpg": 0.1
       }
     },
     {
@@ -1791,24 +1521,6 @@
         "apg": 3.9,
         "spg": 1,
         "bpg": 0.4
-      }
-    },
-    {
-      "espnId": "4997526",
-      "nombre": "Ousmane Dieng",
-      "equipo": "Milwaukee Bucks",
-      "abrev": "MIL",
-      "pos": "F",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 9,
-      "stats": {
-        "gp": 10,
-        "mpg": 12.2,
-        "ppg": 3.9,
-        "rpg": 1.2,
-        "apg": 1,
-        "spg": 0.2,
-        "bpg": 0
       }
     },
     {
@@ -1920,24 +1632,6 @@
       }
     },
     {
-      "espnId": "5105637",
-      "nombre": "Adem Bona",
-      "equipo": "Philadelphia 76ers",
-      "abrev": "PHI",
-      "pos": "C",
-      "regresoReal": "2026-11-24T01:26:32.149Z",
-      "diasFuera": 9,
-      "stats": {
-        "gp": 9,
-        "mpg": 14.2,
-        "ppg": 2.1,
-        "rpg": 3.9,
-        "apg": 0.8,
-        "spg": 0.4,
-        "bpg": 1
-      }
-    },
-    {
       "espnId": "5106040",
       "nombre": "Tobi Lawal",
       "equipo": "Dallas Mavericks",
@@ -2025,6 +1719,24 @@
         "apg": 1.9,
         "spg": 0.1,
         "bpg": 1.7
+      }
+    },
+    {
+      "espnId": "5175643",
+      "nombre": "Egor Demin",
+      "equipo": "Brooklyn Nets",
+      "abrev": "BKN",
+      "pos": "G",
+      "regresoReal": "2026-12-08T05:00:07.218Z",
+      "diasFuera": 1,
+      "stats": {
+        "gp": 15,
+        "mpg": 22.9,
+        "ppg": 10.7,
+        "rpg": 2.2,
+        "apg": 3,
+        "spg": 0.9,
+        "bpg": 0.3
       }
     },
     {
