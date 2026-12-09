@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T05:00:07.218Z",
+  "actualizado": "2026-12-09T01:50:34.250Z",
   "regresos": [
     {
       "espnId": "1966",
@@ -416,24 +416,6 @@
       }
     },
     {
-      "espnId": "3134916",
-      "nombre": "Jordan McLaughlin",
-      "equipo": "San Antonio Spurs",
-      "abrev": "SA",
-      "pos": "G",
-      "regresoReal": "2026-11-24T23:21:17.199Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 11,
-        "mpg": 10.4,
-        "ppg": 2.5,
-        "rpg": 1.7,
-        "apg": 1.7,
-        "spg": 1,
-        "bpg": 0.2
-      }
-    },
-    {
       "espnId": "3135045",
       "nombre": "Grayson Allen",
       "equipo": "Charlotte Hornets",
@@ -578,24 +560,6 @@
       }
     },
     {
-      "espnId": "4066218",
-      "nombre": "Grant Williams",
-      "equipo": "Charlotte Hornets",
-      "abrev": "CHA",
-      "pos": "F",
-      "regresoReal": "2026-11-24T23:21:17.199Z",
-      "diasFuera": 5,
-      "stats": {
-        "gp": 3,
-        "mpg": 22,
-        "ppg": 11.3,
-        "rpg": 2.7,
-        "apg": 0.7,
-        "spg": 0.3,
-        "bpg": 0.3
-      }
-    },
-    {
       "espnId": "4066259",
       "nombre": "De'Aaron Fox",
       "equipo": "San Antonio Spurs",
@@ -665,24 +629,6 @@
         "apg": 3.3,
         "spg": 1.5,
         "bpg": 0.5
-      }
-    },
-    {
-      "espnId": "4066457",
-      "nombre": "Austin Reaves",
-      "equipo": "Los Angeles Lakers",
-      "abrev": "LAL",
-      "pos": "G",
-      "regresoReal": "2026-11-27T21:28:08.347Z",
-      "diasFuera": 13,
-      "stats": {
-        "gp": 12,
-        "mpg": 35.3,
-        "ppg": 24.7,
-        "rpg": 3.3,
-        "apg": 4.7,
-        "spg": 1.2,
-        "bpg": 0.3
       }
     },
     {
