@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T21:17:32.182Z",
+  "actualizado": "2026-12-25T21:18:29.879Z",
   "regresos": [
     {
       "espnId": "3213",
@@ -17,24 +17,6 @@
         "apg": 1.9,
         "spg": 0.3,
         "bpg": 1
-      }
-    },
-    {
-      "espnId": "3975",
-      "nombre": "Stephen Curry",
-      "equipo": "Golden State Warriors",
-      "abrev": "GS",
-      "pos": "G",
-      "regresoReal": "2026-12-24T21:17:32.182Z",
-      "diasFuera": 8,
-      "stats": {
-        "gp": 16,
-        "mpg": 28,
-        "ppg": 28.9,
-        "rpg": 3.6,
-        "apg": 4.1,
-        "spg": 0.8,
-        "bpg": 0.2
       }
     },
     {
@@ -92,39 +74,21 @@
       }
     },
     {
-      "espnId": "6475",
-      "nombre": "Klay Thompson",
-      "equipo": "Miami Heat",
-      "abrev": "MIA",
+      "espnId": "2528426",
+      "nombre": "Jordan Clarkson",
+      "equipo": "New York Knicks",
+      "abrev": "NY",
       "pos": "G",
-      "regresoReal": "2026-12-11T08:04:17.196Z",
-      "diasFuera": 3,
+      "regresoReal": "2026-12-25T21:18:29.879Z",
+      "diasFuera": 35,
       "stats": {
-        "gp": 21,
-        "mpg": 24.7,
-        "ppg": 14.5,
-        "rpg": 1.8,
-        "apg": 2.2,
-        "spg": 0.3,
-        "bpg": 0.7
-      }
-    },
-    {
-      "espnId": "6589",
-      "nombre": "Draymond Green",
-      "equipo": "Golden State Warriors",
-      "abrev": "GS",
-      "pos": "F",
-      "regresoReal": "2026-12-24T21:17:32.182Z",
-      "diasFuera": 14,
-      "stats": {
-        "gp": 21,
-        "mpg": 25.9,
-        "ppg": 4.1,
-        "rpg": 4.6,
-        "apg": 6,
-        "spg": 0.9,
-        "bpg": 0.7
+        "gp": 13,
+        "mpg": 9.6,
+        "ppg": 4.9,
+        "rpg": 1.5,
+        "apg": 0.4,
+        "spg": 0.2,
+        "bpg": 0.2
       }
     },
     {
@@ -272,21 +236,21 @@
       }
     },
     {
-      "espnId": "3032977",
-      "nombre": "Giannis Antetokounmpo",
-      "equipo": "Miami Heat",
-      "abrev": "MIA",
-      "pos": "F",
-      "regresoReal": "2026-12-11T08:04:17.196Z",
-      "diasFuera": 4,
+      "espnId": "2991350",
+      "nombre": "Alex Caruso",
+      "equipo": "Oklahoma City Thunder",
+      "abrev": "OKC",
+      "pos": "G",
+      "regresoReal": "2026-12-25T21:18:29.879Z",
+      "diasFuera": 8,
       "stats": {
         "gp": 20,
-        "mpg": 32.4,
-        "ppg": 28.5,
-        "rpg": 12.9,
-        "apg": 5.1,
-        "spg": 0.9,
-        "bpg": 1.2
+        "mpg": 21.5,
+        "ppg": 8.9,
+        "rpg": 3.6,
+        "apg": 2.8,
+        "spg": 1.2,
+        "bpg": 0.6
       }
     },
     {
@@ -632,24 +596,6 @@
       }
     },
     {
-      "espnId": "3934673",
-      "nombre": "Donte DiVincenzo",
-      "equipo": "Minnesota Timberwolves",
-      "abrev": "MIN",
-      "pos": "G",
-      "regresoReal": "2026-12-24T21:17:32.182Z",
-      "diasFuera": 40,
-      "stats": {
-        "gp": 82,
-        "mpg": 30.4,
-        "ppg": 12.2,
-        "rpg": 4.1,
-        "apg": 3.8,
-        "spg": 1.3,
-        "bpg": 0.4
-      }
-    },
-    {
       "espnId": "3934719",
       "nombre": "OG Anunoby",
       "equipo": "New York Knicks",
@@ -740,24 +686,6 @@
       }
     },
     {
-      "espnId": "4066336",
-      "nombre": "Lauri Markkanen",
-      "equipo": "Utah Jazz",
-      "abrev": "UTAH",
-      "pos": "F",
-      "regresoReal": "2026-12-11T08:04:17.196Z",
-      "diasFuera": 26,
-      "stats": {
-        "gp": 8,
-        "mpg": 30.9,
-        "ppg": 18,
-        "rpg": 6.8,
-        "apg": 2,
-        "spg": 0.6,
-        "bpg": 0.6
-      }
-    },
-    {
       "espnId": "4066354",
       "nombre": "Payton Pritchard",
       "equipo": "Boston Celtics",
@@ -791,24 +719,6 @@
         "apg": 2.8,
         "spg": 1,
         "bpg": 0.5
-      }
-    },
-    {
-      "espnId": "4066648",
-      "nombre": "Rui Hachimura",
-      "equipo": "Denver Nuggets",
-      "abrev": "DEN",
-      "pos": "F",
-      "regresoReal": "2026-12-19T19:49:10.751Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 22,
-        "mpg": 29.7,
-        "ppg": 14,
-        "rpg": 6.2,
-        "apg": 1.6,
-        "spg": 0.9,
-        "bpg": 0.3
       }
     },
     {
@@ -1208,24 +1118,6 @@
       }
     },
     {
-      "espnId": "4432158",
-      "nombre": "Evan Mobley",
-      "equipo": "Cleveland Cavaliers",
-      "abrev": "CLE",
-      "pos": "C",
-      "regresoReal": "2026-12-11T08:04:17.196Z",
-      "diasFuera": 26,
-      "stats": {
-        "gp": 12,
-        "mpg": 32,
-        "ppg": 16.9,
-        "rpg": 7.3,
-        "apg": 3.6,
-        "spg": 0.6,
-        "bpg": 1.1
-      }
-    },
-    {
       "espnId": "4432194",
       "nombre": "Day'Ron Sharpe",
       "equipo": "Brooklyn Nets",
@@ -1403,42 +1295,6 @@
         "apg": 2,
         "spg": 0.9,
         "bpg": 1.4
-      }
-    },
-    {
-      "espnId": "4592427",
-      "nombre": "Spencer Jones",
-      "equipo": "Denver Nuggets",
-      "abrev": "DEN",
-      "pos": "F",
-      "regresoReal": "2026-12-19T19:49:10.751Z",
-      "diasFuera": 19,
-      "stats": {
-        "gp": 11,
-        "mpg": 17.7,
-        "ppg": 3.5,
-        "rpg": 2.3,
-        "apg": 0.6,
-        "spg": 0.2,
-        "bpg": 0.5
-      }
-    },
-    {
-      "espnId": "4592492",
-      "nombre": "Bones Hyland",
-      "equipo": "Minnesota Timberwolves",
-      "abrev": "MIN",
-      "pos": "G",
-      "regresoReal": "2026-12-24T21:17:32.182Z",
-      "diasFuera": 4,
-      "stats": {
-        "gp": 28,
-        "mpg": 17.9,
-        "ppg": 12.8,
-        "rpg": 2.2,
-        "apg": 3.5,
-        "spg": 0.9,
-        "bpg": 0.3
       }
     },
     {
@@ -1694,24 +1550,6 @@
       }
     },
     {
-      "espnId": "4896372",
-      "nombre": "Walter Clayton Jr.",
-      "equipo": "Dallas Mavericks",
-      "abrev": "DAL",
-      "pos": "G",
-      "regresoReal": "2026-12-11T08:04:17.196Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 21,
-        "mpg": 17.2,
-        "ppg": 6.8,
-        "rpg": 2.5,
-        "apg": 3,
-        "spg": 0.6,
-        "bpg": 0.1
-      }
-    },
-    {
       "espnId": "4897943",
       "nombre": "Dalton Knecht",
       "equipo": "New York Knicks",
@@ -1943,24 +1781,6 @@
         "apg": 3.1,
         "spg": 1.3,
         "bpg": 3.8
-      }
-    },
-    {
-      "espnId": "5105637",
-      "nombre": "Adem Bona",
-      "equipo": "Philadelphia 76ers",
-      "abrev": "PHI",
-      "pos": "C",
-      "regresoReal": "2026-12-11T08:04:17.196Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 16,
-        "mpg": 14.8,
-        "ppg": 2.8,
-        "rpg": 4.6,
-        "apg": 0.8,
-        "spg": 0.4,
-        "bpg": 1.1
       }
     },
     {
