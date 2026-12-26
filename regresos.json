@@ -1,6 +1,24 @@
 {
-  "actualizado": "2026-12-25T21:18:29.879Z",
+  "actualizado": "2026-12-26T20:06:50.094Z",
   "regresos": [
+    {
+      "espnId": "1966",
+      "nombre": "LeBron James",
+      "equipo": "Philadelphia 76ers",
+      "abrev": "PHI",
+      "pos": "F",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 3,
+      "stats": {
+        "gp": 23,
+        "mpg": 32.9,
+        "ppg": 17.8,
+        "rpg": 6.4,
+        "apg": 6.5,
+        "spg": 1,
+        "bpg": 0.6
+      }
+    },
     {
       "espnId": "3213",
       "nombre": "Al Horford",
@@ -17,6 +35,24 @@
         "apg": 1.9,
         "spg": 0.3,
         "bpg": 1
+      }
+    },
+    {
+      "espnId": "3975",
+      "nombre": "Stephen Curry",
+      "equipo": "Golden State Warriors",
+      "abrev": "GS",
+      "pos": "G",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 10,
+      "stats": {
+        "gp": 17,
+        "mpg": 28.2,
+        "ppg": 29.1,
+        "rpg": 3.9,
+        "apg": 4.1,
+        "spg": 0.8,
+        "bpg": 0.2
       }
     },
     {
@@ -71,6 +107,24 @@
         "apg": 1.3,
         "spg": 1.7,
         "bpg": 0.3
+      }
+    },
+    {
+      "espnId": "6589",
+      "nombre": "Draymond Green",
+      "equipo": "Golden State Warriors",
+      "abrev": "GS",
+      "pos": "F",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 16,
+      "stats": {
+        "gp": 22,
+        "mpg": 26.1,
+        "ppg": 4.1,
+        "rpg": 4.6,
+        "apg": 6,
+        "spg": 0.9,
+        "bpg": 0.6
       }
     },
     {
@@ -161,24 +215,6 @@
         "apg": 2.9,
         "spg": 0.7,
         "bpg": 0.5
-      }
-    },
-    {
-      "espnId": "2991070",
-      "nombre": "Jerami Grant",
-      "equipo": "Memphis Grizzlies",
-      "abrev": "MEM",
-      "pos": "F",
-      "regresoReal": "2026-12-12T08:12:33.441Z",
-      "diasFuera": 22,
-      "stats": {
-        "gp": 15,
-        "mpg": 22.3,
-        "ppg": 10.6,
-        "rpg": 1.7,
-        "apg": 1.8,
-        "spg": 0.5,
-        "bpg": 0.9
       }
     },
     {
@@ -341,24 +377,6 @@
         "apg": 5.1,
         "spg": 1.2,
         "bpg": 0.6
-      }
-    },
-    {
-      "espnId": "3102530",
-      "nombre": "Jusuf Nurkic",
-      "equipo": "Utah Jazz",
-      "abrev": "UTAH",
-      "pos": "C",
-      "regresoReal": "2026-12-13T06:25:03.791Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 6,
-        "mpg": 20.5,
-        "ppg": 7.2,
-        "rpg": 8.2,
-        "apg": 8,
-        "spg": 1,
-        "bpg": 0
       }
     },
     {
@@ -593,6 +611,24 @@
         "apg": 6,
         "spg": 0.8,
         "bpg": 0.3
+      }
+    },
+    {
+      "espnId": "3934673",
+      "nombre": "Donte DiVincenzo",
+      "equipo": "Minnesota Timberwolves",
+      "abrev": "MIN",
+      "pos": "G",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 42,
+      "stats": {
+        "gp": 82,
+        "mpg": 30.4,
+        "ppg": 12.2,
+        "rpg": 4.1,
+        "apg": 3.8,
+        "spg": 1.3,
+        "bpg": 0.4
       }
     },
     {
@@ -884,6 +920,24 @@
       }
     },
     {
+      "espnId": "4279888",
+      "nombre": "Ja Morant",
+      "equipo": "Portland Trail Blazers",
+      "abrev": "POR",
+      "pos": "G",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 4,
+      "stats": {
+        "gp": 14,
+        "mpg": 29.9,
+        "ppg": 18.2,
+        "rpg": 2.9,
+        "apg": 5.4,
+        "spg": 1,
+        "bpg": 0.1
+      }
+    },
+    {
       "espnId": "4351852",
       "nombre": "Mitchell Robinson",
       "equipo": "Boston Celtics",
@@ -935,6 +989,24 @@
         "apg": 4.6,
         "spg": 1,
         "bpg": 0.2
+      }
+    },
+    {
+      "espnId": "4395628",
+      "nombre": "Zion Williamson",
+      "equipo": "New Orleans Pelicans",
+      "abrev": "NO",
+      "pos": "F",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 3,
+      "stats": {
+        "gp": 28,
+        "mpg": 33.6,
+        "ppg": 22.5,
+        "rpg": 5.5,
+        "apg": 3,
+        "spg": 1.5,
+        "bpg": 0.9
       }
     },
     {
@@ -1154,24 +1226,6 @@
       }
     },
     {
-      "espnId": "4432247",
-      "nombre": "Jaylen Clark",
-      "equipo": "Minnesota Timberwolves",
-      "abrev": "MIN",
-      "pos": "G",
-      "regresoReal": "2026-12-17T20:33:12.709Z",
-      "diasFuera": 32,
-      "stats": {
-        "gp": 12,
-        "mpg": 13.6,
-        "ppg": 4.5,
-        "rpg": 2.1,
-        "apg": 0.8,
-        "spg": 0.9,
-        "bpg": 0.2
-      }
-    },
-    {
       "espnId": "4432446",
       "nombre": "Jabari Walker",
       "equipo": "Philadelphia 76ers",
@@ -1370,6 +1424,24 @@
       }
     },
     {
+      "espnId": "4683634",
+      "nombre": "Bennedict Mathurin",
+      "equipo": "New Orleans Pelicans",
+      "abrev": "NO",
+      "pos": "G",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 42,
+      "stats": {
+        "gp": 13,
+        "mpg": 14.5,
+        "ppg": 5.1,
+        "rpg": 1.6,
+        "apg": 1.1,
+        "spg": 0.3,
+        "bpg": 0
+      }
+    },
+    {
       "espnId": "4683742",
       "nombre": "Julian Reese",
       "equipo": "New Orleans Pelicans",
@@ -1550,24 +1622,6 @@
       }
     },
     {
-      "espnId": "4897943",
-      "nombre": "Dalton Knecht",
-      "equipo": "New York Knicks",
-      "abrev": "NY",
-      "pos": "F",
-      "regresoReal": "2026-12-12T08:12:33.441Z",
-      "diasFuera": 4,
-      "stats": {
-        "gp": 4,
-        "mpg": 8,
-        "ppg": 3.3,
-        "rpg": 1.8,
-        "apg": 0.3,
-        "spg": 0,
-        "bpg": 0.3
-      }
-    },
-    {
       "espnId": "4903027",
       "nombre": "Cedric Coward",
       "equipo": "Memphis Grizzlies",
@@ -1619,6 +1673,24 @@
         "apg": 2,
         "spg": 0.5,
         "bpg": 0.3
+      }
+    },
+    {
+      "espnId": "4997538",
+      "nombre": "Karlo Matkovic",
+      "equipo": "New Orleans Pelicans",
+      "abrev": "NO",
+      "pos": "F",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 20,
+      "stats": {
+        "gp": 20,
+        "mpg": 16,
+        "ppg": 5.6,
+        "rpg": 3.5,
+        "apg": 0.8,
+        "spg": 0.5,
+        "bpg": 0.5
       }
     },
     {
@@ -1802,6 +1874,24 @@
       }
     },
     {
+      "espnId": "5105854",
+      "nombre": "Braden Smith",
+      "equipo": "Indiana Pacers",
+      "abrev": "IND",
+      "pos": "G",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 6,
+      "stats": {
+        "gp": 17,
+        "mpg": 14.3,
+        "ppg": 3.9,
+        "rpg": 1.5,
+        "apg": 3,
+        "spg": 0.8,
+        "bpg": 0.2
+      }
+    },
+    {
       "espnId": "5108024",
       "nombre": "Yanic Konan Niederhauser",
       "equipo": "LA Clippers",
@@ -1928,24 +2018,6 @@
       }
     },
     {
-      "espnId": "5174563",
-      "nombre": "Kyshawn George",
-      "equipo": "Washington Wizards",
-      "abrev": "WSH",
-      "pos": "F",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 25,
-        "mpg": 33.8,
-        "ppg": 17.8,
-        "rpg": 4.8,
-        "apg": 4.5,
-        "spg": 0.9,
-        "bpg": 1.3
-      }
-    },
-    {
       "espnId": "5175643",
       "nombre": "Egor Demin",
       "equipo": "Brooklyn Nets",
@@ -2033,6 +2105,24 @@
         "apg": 0.8,
         "spg": 0.5,
         "bpg": 0
+      }
+    },
+    {
+      "espnId": "5254165",
+      "nombre": "Keaton Wagler",
+      "equipo": "LA Clippers",
+      "abrev": "LAC",
+      "pos": "G",
+      "regresoReal": "2026-12-26T20:06:50.094Z",
+      "diasFuera": 3,
+      "stats": {
+        "gp": 28,
+        "mpg": 21.6,
+        "ppg": 11.2,
+        "rpg": 3.4,
+        "apg": 2.4,
+        "spg": 0.7,
+        "bpg": 0.1
       }
     },
     {
