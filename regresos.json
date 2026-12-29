@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T00:37:16.448Z",
+  "actualizado": "2026-12-29T22:12:23.606Z",
   "regresos": [
     {
       "espnId": "3978",
@@ -74,21 +74,21 @@
       }
     },
     {
-      "espnId": "6583",
-      "nombre": "Anthony Davis",
-      "equipo": "Washington Wizards",
-      "abrev": "WSH",
-      "pos": "F",
-      "regresoReal": "2026-12-27T20:39:02.829Z",
-      "diasFuera": 4,
+      "espnId": "6606",
+      "nombre": "Damian Lillard",
+      "equipo": "Portland Trail Blazers",
+      "abrev": "POR",
+      "pos": "G",
+      "regresoReal": "2026-12-29T22:12:23.606Z",
+      "diasFuera": 32,
       "stats": {
-        "gp": 26,
-        "mpg": 34.6,
-        "ppg": 24.3,
-        "rpg": 11.3,
-        "apg": 2.5,
-        "spg": 1.2,
-        "bpg": 1.6
+        "gp": 18,
+        "mpg": 29.9,
+        "ppg": 20.9,
+        "rpg": 3.2,
+        "apg": 4.2,
+        "spg": 0.7,
+        "bpg": 0.2
       }
     },
     {
@@ -269,24 +269,6 @@
         "apg": 2.9,
         "spg": 1.1,
         "bpg": 0.6
-      }
-    },
-    {
-      "espnId": "3059318",
-      "nombre": "Joel Embiid",
-      "equipo": "Philadelphia 76ers",
-      "abrev": "PHI",
-      "pos": "C",
-      "regresoReal": "2026-12-29T00:37:16.448Z",
-      "diasFuera": 8,
-      "stats": {
-        "gp": 21,
-        "mpg": 31.9,
-        "ppg": 20.1,
-        "rpg": 8.8,
-        "apg": 4.3,
-        "spg": 1.1,
-        "bpg": 1
       }
     },
     {
@@ -560,24 +542,6 @@
       }
     },
     {
-      "espnId": "3917376",
-      "nombre": "Jaylen Brown",
-      "equipo": "Philadelphia 76ers",
-      "abrev": "PHI",
-      "pos": "G",
-      "regresoReal": "2026-12-18T20:30:14.299Z",
-      "diasFuera": 23,
-      "stats": {
-        "gp": 16,
-        "mpg": 33.2,
-        "ppg": 21.4,
-        "rpg": 6,
-        "apg": 3.4,
-        "spg": 1.3,
-        "bpg": 0.4
-      }
-    },
-    {
       "espnId": "3934672",
       "nombre": "Jalen Brunson",
       "equipo": "New York Knicks",
@@ -614,24 +578,6 @@
       }
     },
     {
-      "espnId": "3936099",
-      "nombre": "Derrick Jones Jr.",
-      "equipo": "Denver Nuggets",
-      "abrev": "DEN",
-      "pos": "F",
-      "regresoReal": "2026-12-19T19:49:10.751Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 24,
-        "mpg": 27.8,
-        "ppg": 10.8,
-        "rpg": 4.4,
-        "apg": 1.1,
-        "spg": 1.1,
-        "bpg": 0.8
-      }
-    },
-    {
       "espnId": "4017837",
       "nombre": "Ivica Zubac",
       "equipo": "Indiana Pacers",
@@ -665,6 +611,24 @@
         "apg": 6.9,
         "spg": 1,
         "bpg": 0.7
+      }
+    },
+    {
+      "espnId": "4066211",
+      "nombre": "Robert Williams III",
+      "equipo": "Portland Trail Blazers",
+      "abrev": "POR",
+      "pos": "C",
+      "regresoReal": "2026-12-29T22:12:23.606Z",
+      "diasFuera": 2,
+      "stats": {
+        "gp": 25,
+        "mpg": 16.5,
+        "ppg": 5.6,
+        "rpg": 6.6,
+        "apg": 0.9,
+        "spg": 0.5,
+        "bpg": 1.1
       }
     },
     {
@@ -740,24 +704,6 @@
       }
     },
     {
-      "espnId": "4277843",
-      "nombre": "Gary Trent Jr.",
-      "equipo": "Milwaukee Bucks",
-      "abrev": "MIL",
-      "pos": "G",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 4,
-      "stats": {
-        "gp": 10,
-        "mpg": 11.7,
-        "ppg": 4.1,
-        "rpg": 0.8,
-        "apg": 0.3,
-        "spg": 0.8,
-        "bpg": 0
-      }
-    },
-    {
       "espnId": "4277847",
       "nombre": "Wendell Carter Jr.",
       "equipo": "Orlando Magic",
@@ -773,24 +719,6 @@
         "apg": 1.4,
         "spg": 0.9,
         "bpg": 0.8
-      }
-    },
-    {
-      "espnId": "4277961",
-      "nombre": "Jaren Jackson Jr.",
-      "equipo": "Utah Jazz",
-      "abrev": "UTAH",
-      "pos": "F",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 31,
-      "stats": {
-        "gp": 4,
-        "mpg": 26,
-        "ppg": 16.3,
-        "rpg": 5,
-        "apg": 2,
-        "spg": 0.3,
-        "bpg": 1.3
       }
     },
     {
@@ -1082,24 +1010,6 @@
       }
     },
     {
-      "espnId": "4397020",
-      "nombre": "Luguentz Dort",
-      "equipo": "Atlanta Hawks",
-      "abrev": "ATL",
-      "pos": "G",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 10,
-      "stats": {
-        "gp": 22,
-        "mpg": 24.5,
-        "ppg": 9.8,
-        "rpg": 3,
-        "apg": 1.3,
-        "spg": 1.2,
-        "bpg": 0.2
-      }
-    },
-    {
       "espnId": "4397140",
       "nombre": "Kevin Porter Jr.",
       "equipo": "Orlando Magic",
@@ -1370,42 +1280,6 @@
       }
     },
     {
-      "espnId": "4432816",
-      "nombre": "LaMelo Ball",
-      "equipo": "Minnesota Timberwolves",
-      "abrev": "MIN",
-      "pos": "G",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 19,
-      "stats": {
-        "gp": 19,
-        "mpg": 28.4,
-        "ppg": 17.3,
-        "rpg": 4.4,
-        "apg": 5.7,
-        "spg": 1.6,
-        "bpg": 0.2
-      }
-    },
-    {
-      "espnId": "4433192",
-      "nombre": "Tari Eason",
-      "equipo": "Houston Rockets",
-      "abrev": "HOU",
-      "pos": "F",
-      "regresoReal": "2026-12-24T21:17:32.182Z",
-      "diasFuera": 2,
-      "stats": {
-        "gp": 29,
-        "mpg": 24.1,
-        "ppg": 10.7,
-        "rpg": 5.8,
-        "apg": 1.7,
-        "spg": 1,
-        "bpg": 1
-      }
-    },
-    {
       "espnId": "4433287",
       "nombre": "Brandon Miller",
       "equipo": "Charlotte Hornets",
@@ -1496,24 +1370,6 @@
       }
     },
     {
-      "espnId": "4601025",
-      "nombre": "Pelle Larsson",
-      "equipo": "Miami Heat",
-      "abrev": "MIA",
-      "pos": "G",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 3,
-      "stats": {
-        "gp": 20,
-        "mpg": 27.8,
-        "ppg": 10.9,
-        "rpg": 3.1,
-        "apg": 3.2,
-        "spg": 1.2,
-        "bpg": 0.2
-      }
-    },
-    {
       "espnId": "4683634",
       "nombre": "Bennedict Mathurin",
       "equipo": "New Orleans Pelicans",
@@ -1547,60 +1403,6 @@
         "apg": 0,
         "spg": 0,
         "bpg": 0.1
-      }
-    },
-    {
-      "espnId": "4701208",
-      "nombre": "Moussa Cisse",
-      "equipo": "Dallas Mavericks",
-      "abrev": "DAL",
-      "pos": "C",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 13,
-        "mpg": 3.5,
-        "ppg": 1,
-        "rpg": 0.7,
-        "apg": 0.1,
-        "spg": 0,
-        "bpg": 0.2
-      }
-    },
-    {
-      "espnId": "4702134",
-      "nombre": "Norchad Omier",
-      "equipo": "Cleveland Cavaliers",
-      "abrev": "CLE",
-      "pos": "C",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 13,
-      "stats": {
-        "gp": 9,
-        "mpg": 13.1,
-        "ppg": 3.7,
-        "rpg": 5,
-        "apg": 1.3,
-        "spg": 0.6,
-        "bpg": 0.2
-      }
-    },
-    {
-      "espnId": "4702670",
-      "nombre": "Grant Nelson",
-      "equipo": "Brooklyn Nets",
-      "abrev": "BKN",
-      "pos": "F",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 4,
-      "stats": {
-        "gp": 8,
-        "mpg": 15.3,
-        "ppg": 2.4,
-        "rpg": 3.5,
-        "apg": 2.3,
-        "spg": 0.4,
-        "bpg": 0.8
       }
     },
     {
@@ -2100,24 +1902,6 @@
       }
     },
     {
-      "espnId": "5203685",
-      "nombre": "Khaman Maluach",
-      "equipo": "Phoenix Suns",
-      "abrev": "PHX",
-      "pos": "C",
-      "regresoReal": "2026-12-15T12:39:55.180Z",
-      "diasFuera": 1,
-      "stats": {
-        "gp": 24,
-        "mpg": 19.3,
-        "ppg": 7.4,
-        "rpg": 6.2,
-        "apg": 0.8,
-        "spg": 0.4,
-        "bpg": 0.9
-      }
-    },
-    {
       "espnId": "5214640",
       "nombre": "Kasparas Jakucionis",
       "equipo": "Milwaukee Bucks",
@@ -2169,6 +1953,24 @@
         "apg": 0.8,
         "spg": 0.5,
         "bpg": 0
+      }
+    },
+    {
+      "espnId": "5239561",
+      "nombre": "Jase Richardson",
+      "equipo": "Orlando Magic",
+      "abrev": "ORL",
+      "pos": "G",
+      "regresoReal": "2026-12-29T22:12:23.606Z",
+      "diasFuera": 6,
+      "stats": {
+        "gp": 19,
+        "mpg": 14.6,
+        "ppg": 4.3,
+        "rpg": 1.3,
+        "apg": 1.7,
+        "spg": 0.7,
+        "bpg": 0.4
       }
     },
     {
